@@ -1,0 +1,2777 @@
+TheoX:
+"Boatride"
+{"DIALOGUE":
+	[
+		["Dude.", "TheoX"],
+		["I'm like. SO bored.", "TheoX"],
+		["I can see that, yes.", "Old Man"],
+		["Like I seriously don't think you appreciate how bored I am.", "TheoX"],
+	]
+} 
+"midnight night5 ultimate"
+{"DIALOGUE":
+	[
+		["_func",
+			[
+				["addActor", 0, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_MissingChild", 1], 
+				["fadeMusic", "musMidnight_MissingChild", 1, 0],
+				["fadeMusic", "musMidnight_TheBoss", 1, 0],
+				["fadeMusic", "sfxWindyAmbience", 0, 0]
+			]
+		],
+		["Well...", "Hooded Man"],
+		["_func", [["setActor", 4]]],
+		["It seems that despite our best efforts to warn you...", "Hooded Man"],
+		["_func", [["switchActor", [4, 1], "sTalksprites_Vanny"]]],
+		["...You still wound up seeing this thing through to the end.", "White Rabbit"],
+		["_func", [["setActor", 7]]],
+		["Seriously, what is your deal!? Are you just doing this for fun!?", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["You didn't make ANYONE happy here! All you did was...TICK US OFF!!", "White Rabbit"],
+		["_func", [["switchActor", [2, 0]]]],
+		["For once, I agree with her. This...really accomplished nothing.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Our goals are fundamentally incompatible. If this was your way of finding a compromise between us, I'm afraid it was all in vain.", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["If you want to do any good with what you've collected here...you'll need to choose between us.", "Hooded Man"],
+		["_func", [["switchActor", [5, 1]]]],
+		["Well, he's not gonna side with YOU, that's for sure.", "White Rabbit"],
+		["_func", [["setActor", 4]]],
+		["...Though I also doubt he'll want to side with me either, considering all that stuff I said last night...", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["But hey, water under the bridge, eh?", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["You've got four LOVELY little animatronics here... Why don't we let bygones be bygones and make the most out of them?", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["I'll be sure to reward you HANDSOMELY if you do~!", "White Rabbit"],
+		["_func", [["switchActor", [4, 0]]]],
+		["If you're smart, you won't fall for such an obvious bribe.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Listen, I understand that we may have gotten off on the wrong foot...but you do still have one last chance to do some good here.", "Hooded Man"],
+		["_func", [["setActor", 0]]],
+		["Hand over those masks, and you'll never have to hear from either of us again.", "Hooded Man"],
+		["_func", [["setActor", 2]]],
+		["Then, you'll be free to...do whatever it is you're trying to do here.", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["Will you make the right choice?", "Hooded Man"],
+		
+		["_split", false, "HasTalbert", true, 
+			[
+				["_skip"],
+				["Look, could you two PLEASE let me finish for five seconds? I-", "TheoX"],
+				["_delay", 120],
+				["_func",
+					[
+						["stopSound", "musMidnight_MissingChild"],
+						["playSound", "sfxPhoneRing", 10, true]
+					]
+				],
+				["_buffer"],
+				["_func", [["switchActor", [2, 1]]]],
+				["...Uhh, who's that?", "White Rabbit"],
+				["...It's my boss. Oh, great.", "TheoX"],
+				["_func",
+					[
+						["stopSound", "sfxPhoneRing"],
+						["playSound", "sfxPhonePickup", 10, false]
+					]
+				],
+				["_delay", 120],
+				
+				["WAAAAAAAAAAHH!!", "The Boss"],
+				["_effect", 0, 99, "Shake"],
+				["_func", [["playMusic", "musMidnight_TheBoss", 0.5]]],
+				["Uh... everything alright, Boss? (Please don't tell me I'm getting fired.)", "TheoX"],
+		["NO! EVERYTHING IS NOT GOOD!", "The Boss"],
+				["_effect", 0, 2, "Shake"],
+				["_effect", 18, 20, "Shake"],
+				["When were you gonna tell me about these FILES, huh!?", "The Boss"],
+				["_func", [["switchActor", [0, 0]]]],
+				["Files? What files?", "Hooded Man"],
+				["Eh? Is there another guy with you?", "The Boss"],
+				["Uh, yeah, there's... two people here. I'll put you on speaker, I guess.", "TheoX"],
+				["_func", [["switchActor", [0, 1]]]],
+				["Uh... Hi there, Mr. Bossman!", "White Rabbit"],
+				["Hey, chump! It's me, the...", "The Boss"],
+				["...Hey, wait a second! I recognize that voice! You're that creep who's been loitering outside my restaurant!", "The Boss"],
+				["_func", [["switchActor", [0, 0]]]],
+				["And you! The other guy! You two are trying to swindle my employees away, aren't you!?", "The Boss"],
+				["_func", [["setActor", 4]]],
+				["Ah, so YOU'RE the one who's decided to keep this walking corpse of a brand alive.", "Hooded Man"],
+				["_func", [["setActor", 1]]],
+				["I have to say, you're certainly living up to everything I expected you to be.", "Hooded Man"],
+				["Bah, some nerve! Don't think I can't see what you're trying to do here.", "The Boss"],
+				["You're trying to get my employees to do your dirty work for you...when the only person they do unpaid work for is ME!", "The Boss"],
+				["_func", [["switchActor", [4, 1]]]],
+				["Now, get lost before you cost me anymore of my time! My employee needs to get back to what REALLY matters here...", "The Boss"],
+				["Making. Me. RRRRRRRRRRICH!!", "The Boss"],
+				["_effect", 12, 99, "Shake"],
+				["_skip"],
+				["Can EVERYONE stop yelling for one second? I'm trying to explain-", "TheoX"],
+				
+				["_func",
+					[
+						["switchActor", [1, 0]],
+						["playSound", "sfxMetalImpact", 10, false, 0.5]
+					]
+				],
+				["Oh, what REALLY matters!?", "Hooded Man"],
+				["...He snatched the phone right out of your hands.", ""],
+				["_func", [["setActor", 3]]],
+				["If you cared about what REALLY mattered, you wouldn't have bought this company in the first place!", "Hooded Man"],
+				["_func", [["setActor", 4]]],
+				["Dragging on its miserable legacy, all for a couple pennies...you're absolutely despicable!", "Hooded Man"],
+				["_func", [["switchActor", [5, 1]]]],
+				["Pssh, yeah, not to mention nowhere NEAR as charming as the old owner.", "White Rabbit"],
+				["_func", [["switchActor", [5, 0]]]],
+				["Quiet. You're not part of this.", "Hooded Man"],
+				["_skip"],
+				["Oh, come ON, I was literally trying to-", "TheoX"],
+				
+				["_prescripted_sequence", "talbert"],
+				
+				["...You furrow watching the scene unfold in front of you.", ""],
+				["Thinking about your actions over the past few days, you wonder why you even went through any of it.", ""],
+				["Why? You took on so much unnecessary extra work for this job, and for what?", ""],
+				["For people who only care about themselves? So you can just get fired all over again?", ""],
+				["...You grit your teeth. Everybody's playing you for a fool, keeping you just enough in the dark so you'll help them.", ""],
+				["Why should you help someone who won't tell you everything, right?", ""],
+				["...But, maybe... The answers you seek are closer than you realize.", ""],
+				["Your hand drifts into your pocket, awkwardly looking for somewhere to put it, and that's when you feel it.", ""],
+				["_func", [["talbertReveal"]]],
+				["...Those files you bought earlier.", ""],
+				["You don't know who Talbert is, but...", ""],
+				["Without even opening them, you can sense it. The history everyone hid from you...", ""],
+				["...Until now.", ""],
+				["If you're only a few turns of the page away from the context you seek...", ""],
+				["...Then...", ""],
+				["_func", 
+					[
+						["talbertPuppet"],
+						["stopSound", "sfxWindyAmbience"]
+					]
+				],
+				["...Why don't we read them...together?", ""],
+				["_func", [["talbert"]]]
+			],
+					
+			[
+				["Well, it seems no matter what decision you make here...somebody will be left behind. Some loose end will remain untied.", ""],
+				["Perhaps under different circumstances, in another life...there would be some way to make both of them happy.", ""],
+				["...But that life isn't the one you're living, so you'll have to choose.", ""],
+				["Who will you go along with?", ""],
+				["_option", ["Michael", "ChoiceConfirmUlt_Good"]],
+				["_option", ["The rabbit", "ChoiceConfirmUlt_Evil"]]
+			]
+		]
+	]
+} 
+"M N5 Micheal (I'll be referring Midnight as "M" and Night as "N" so it's easier for me)"
+{"DIALOGUE":
+	[
+		["...It seems someone's outside.", "TheoX"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["Pardon me, but...you ARE the night watchman at this location, yes?", "Hooded Man"],
+		["(What's with this guy? He...doesn't look right.)", "TheoX"],
+		["...And you are?", "TheoX"],
+		["_func", [["setActor", 4]]],
+		["Ah, where are my manners?", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["My name is Michael. Nice to meet you.", "Michael"],
+		["Uh...likewise.", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["Pardon my sudden appearance, it's just that...there was something I wished to ask of you.", "Michael"],
+		["Listen man, if you're looking for money, you're asking the wrong guy. My wage isn't exactly competitive.", "TheoX"],
+		["_func", [["setActor", 1]]],
+		["Oh no, no no, nothing like that! It's, well...", "Michael"],
+		["_func", [["setActor", 1]]],
+		["Do you recognize this?", "Michael"],
+		["Out from his dingy sweater, Michael presents something familiar...", ""],
+		["...It's that Freddy mask you pried from the puppet's hands last night!", ""],
+		["Oh hey, yeah! That's...", "TheoX"],
+		["...Wait, how the hell did you get that? I could've sworn it was in the...", "TheoX"],
+		["_func", [["setActor", 2]]],
+		["I would've thought even you newer hires would at least remember to keep the entrances locked...", "Michael"],
+		["_func", [["setActor", 3]]],
+		["Or did your training go with the rest of the budget cuts?", "Michael"],
+		["...", "TheoX"],
+		
+		["_func", [["setActor", 2]]],
+		["...Regardless.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["I just couldn't help but wonder what use you would have for something like this, knowing the hoops you must've jumped through to get it.", "Michael"],
+		["I could wonder just the same about you.", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["...Ah, right then, I suppose I never did explain myself, did I?", "Michael"],
+		["_func", [["setActor", 4]]],
+		["You see, as for myself...I suppose you could say I have a...loose end or two to tie up. A bit of a personal score to settle.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["And in order to do so...I need these masks. All four of them.", "Michael"],
+		["So you want me to...", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["...Bring the rest to me, yes.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["If you intend to continue visiting the other abandoned Freddy's locations as you have been already, you should quickly find the rest.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["I simply ask that you continue to collect them all and bring them to me.", "Michael"],
+		["...I'll be honest with you, buddy, breaking into my place of work to ask me to do your errands doesn't exactly set a good first impression.", "TheoX"],
+		["Why, exactly, should I do this for you and not just call the cops?", "TheoX"],
+		["_func", [["setActor", 2]]],
+		["I suppose nothing about this really does benefit you, does it?", "Michael"],
+		["_func", [["setActor", 0]]],
+		["Though, if you do choose to do so regardless...", "Michael"],
+		["_func", [["setActor", 1]]],
+		["...Know that you'd be making an old friend of mine very, very happy.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["I trust you to make the right decision.", "Michael"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And, just as suddenly as he appeared, the mysterious hooded man disappeared into the darkness.", ""],
+		["...What a weirdo.", "TheoX"],
+		["What the hell did he even mean by that? By ANY of that?", "TheoX"],
+		["...Bah, whatever. I've got a job to do, might as well get back to doing it.", "TheoX"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M N4 Micheal"
+{"DIALOGUE":
+	[
+		["(Oh, great. Mike's back. The OTHER Mike.)", "TheoX"],
+		["_func",
+			[
+				["addActor", 0, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["Ah, good to see you again. You found the third one.", "Michael"],
+		["_func", [["setActor", 4]]],
+		["...Which should mean only one remains. As much as I would like to say it's smooth sailing from here, you know how things are with this company by now.", "Michael"],
+		["Eh, I've survived four shifts of this circus. What's one more?", "TheoX"],
+		["So, uh... can we finally talk about these masks? You've been real vague about what makes them so important.", "TheoX"],
+		["_func", [["setActor", 1]]],
+		["...Yes, I suppose I owe you that much for getting this far.", "Michael"],
+		["_func", [["setActor", 0]]],
+		["I imagine you're quite familiar with the...reputation this company has garnered by now, yes?", "Michael"],
+		["I've heard a few things here and there. Nothing too specific, though.", "TheoX"],
+		["_func", [["setActor", 4]]],
+		["A fair few unfortunate events have happened across these locations...I'd be the first to tell you as much.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["Disaster after disaster, tragedy after tragedy...it wouldn't be an exaggeration to say this company has been damned since its inception.", "Michael"],
+		["_func", [["setActor", 0]]],
+		["...And every time a tragedy occurs, those there to witness it become...tainted. As do the objects and places surrounding them.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["In fact, I've no doubt you've experienced this phenomenon already. All those props at the last location you visited...", "Michael"],
+		["_func", [["setActor", 3]]],
+		["...Surely you noticed how heavy the atmosphere around them felt, yes?", "Michael"],
+		["_func", [["setActor", 5]]],
+		["And one particular tragedy...one which I myself was there to witness...", "Michael"],
+		["_func", [["setActor", 4]]],
+		["...Nowhere was it seen closer than through the eyeholes of those masks.", "Michael"],
+		["Huh... I see.", "TheoX"],
+		["So... what, a kid died and now one of these masks is haunted? Is that where we're going?", "TheoX"],
+		
+		["_func", [["setActor", 1]]],
+		["Well, no, not quite. These masks just seem to be imbued with some sort of strong, emotional energy.", "Michael"],
+		
+		["_func", [["setActor", 2]]],
+		["One's potent despair, their fear, their...agony, some might call it.", "Michael"],
+		["Some? Wait, you've got a whole vocabulary for creepy ghost stuff?", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["Yes, I've...had people in my life who studied the phenomenon very closely.", "Michael"],
+		["...Uh-huh. Totally normal conversation we're having here.", "TheoX"],
+		["This is WAY over my head... but, uh, glad you're the one dealing with it and not me, I guess.", "TheoX"],
+		["So that's it, then? One more mask and we're done?", "TheoX"],
+		["_func", [["setActor", 1]]],
+		["Yes, that's right. And this last one is the most important one of all.", "Michael"],
+		["_func", [["setActor", 4]]],
+		["...So don't mess this up.", "Michael"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And so, Michael vanished once more.", ""],
+		["Somehow I have even MORE questions than I did two nights ago. How is that even possible?", "TheoX"],
+		["...Whatever. One more night and I can stop thinking about haunted masks. Hopefully.", "TheoX"],
+		["One mask left. Let's just get this over with, che.", "TheoX"],
+		["_func", [["salvage"]]]
+	]
+}
+"M N3 Vanny"
+{"DIALOGUE":
+	[
+		["...Oh, great. It's her.", "TheoX"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Well, well, well! Look at you, you little lunatic! You actually pulled through!", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["Mweeheehee, I was honestly expecting you to flake on me... I guess you must be some sorta masochist, huh?", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Don't worry, don't worry... I like that about you.", "White Rabbit"],
+		["I mean... the robots aren't THAT hard to deal with. They've barely even touched me.", "TheoX"],
+		["(Unless we're counting that stupid papercut from two nights ago...)", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["Oh, it's not just that, no. I'm more referring to everything else that's gone on here!", "White Rabbit"],
+		["The rest of it? What rest of it? You can't just say that and expect me not to ask.", "TheoX"],
+		["_func", [["setActor", 2]]],
+		["...Oh. Right. I forgot you were new here.", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Y'know, you REALLY should do more research before working with someone...I know I have!", "White Rabbit"],
+		["Well, you're clearly the expert here, so why don't you actually TELL me?", "TheoX"],
+		["_func", [["setActor", 1]]],
+		["Oh, I'd LOVE to!", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...It'll have to wait for tomorrow, though.", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["After all, we both have work to do, don't we?", "White Rabbit"],
+		["You really love leaving me out of the loop, huh?", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["Oh, I wouldn't call it that...I like to think of it more like a surprise!", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Carrot-and-stick, my friend! What fun is a task if you don't have a prize waiting for you at the end?", "White Rabbit"],
+		["If that's the carrot...what's the stick?", "TheoX"],
+		["_func", [["setActor", 4]]],
+		["...Huh?", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...Oh, nothing, nothing! I think I just used the wrong saying there, mweehee...", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Either way, I'll see you tomorrow. Don't let me down~!", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness yet again.", ""],
+		["...", "TheoX"],
+		["...Whatever, man. I'm not even gonna try to figure you out.", "TheoX"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M N5 Money"
+{"DIALOGUE":
+	[
+		["_delay", 120],
+		["_func", [["playSound", "sfxPhoneRing", 10, true]]],
+		["...Seriously? Right now?", "TheoX"],
+		["Ugh... what does he want NOW?", "TheoX"],
+		["_func",
+			[
+				["stopSound", "sfxPhoneRing"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["_delay", 120],
+		["WAAAAAAAAAAHH!!", "The Boss"],
+		["_effect", 0, 99, "Shake"],
+		["_func", [["playMusic", "musMidnight_TheBoss", 0.5]]],
+		["Uh... Boss? You sound... not great. Should I be worried?", "TheoX"],
+		["NO! EVERYTHING IS NOT GOOD!", "The Boss"],
+		["_effect", 0, 2, "Shake"],
+		["_effect", 18, 20, "Shake"],
+		["I've been SCAMMED! SWINDLED! HOODWINKED!", "The Boss"],
+		["_effect", 10, 99, "Shake"],
+		["When were you gonna tell me about these files, huh!?", "The Boss"],
+		["Files? What files? I haven't even touched your desk!", "TheoX"],
+		["The ones I found in your office, you stooge! I took a look through them, and as it turns out...", "The Boss"],
+		["Those jerks who sold me the company were hiding MILLIONS in property RIGHT UNDER MY NOSE!", "The Boss"],
+		["Look, you're the only chump I can trust with this, so shut your trap and listen up!", "The Boss"],
+		["According to these files, there's a secret bunker out there in the middle of the woods.", "The Boss"],
+		["And, more importantly...the place is stuffed to the brim with animatronics that could make me RRRRRRRICH!!", "The Boss"],
+		["_effect", 94, 128, "Shake"],
+		["_split", false, "IsGoodOrEvil", false,
+			[
+				["I already worked my whole week! Can't you ask literally anyone else?", "TheoX"],
+				["Grrr...FINE! I'll sweeten the deal.", "The Boss"],
+				["If you do this for me, I'll take you out to a steakhouse I like. My treat!", "The Boss"],
+				["A... steakhouse? ...Okay, you got me. Free food is free food. I'm in.", "TheoX"],
+				["Wahaha, excellent! I knew I could count on you.", "The Boss"],
+				["Now MOVE IT!! Time is money!", "The Boss"],
+				["_effect", 4, 13, "Shake"]
+			],
+			[
+				["I need you to crawl down there and retrieve those bots! And it better be NOW!", "The Boss"],
+				["...Oh, and if you do, I'll, uh...take you out to dinner or something. My treat!", "The Boss"],
+				["I BETTER see you there!", "The Boss"]
+			]
+		],
+		["_delay", 120],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["_split", false, "IsGoodOrEvil", true,
+			[
+				["...Well, you can't do two things at once. You've got a choice to make here.", ""],
+				["Who will you along with?", ""],
+				["_option", ["Help the Boss", "ChoiceConfirm_Money"]],
+				["_split", false, "IsGood", true,
+					[
+						["_option", ["Help Michael", "ChoiceConfirm_Good"]]
+					],
+					[
+						["_option", ["Help the Rabbit", "ChoiceConfirm_Evil"]]
+					]
+				]
+			],
+			[
+				["...This better be worth the trip. (And the gas money...)", "TheoX"],
+				["_func", [["salvage"]]]
+			]
+		]
+	]
+}
+"M Failed"
+{"DIALOGUE":
+	[
+		["Phew... one more weird shift survived. I'm basically a professional at this point.", "TheoX"],
+		["_skip"],
+		["...Wait, where did everyone go?", "TheoX"],
+		["_delay", 120],
+		["_func", [["playSound", "sfxPhoneRing", 10, true]]],
+		["...Oh, it's the Boss. Of course.", "TheoX"],
+		["_func",
+			[
+				["stopSound", "sfxPhoneRing"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		["_delay", 120],
+		
+		["Ring ring, ring ring! Guess who, stooge!", "The Boss"],
+		["_func",[["playMusic", "musMidnight_TheBoss", 0.5]]],
+		["_split", true, "Night", 5, 
+			[
+				["...What are you still doing there!? The longer you stick around, the more I have to pay you, so GO HOME ALREADY!", "The Boss"]
+			],
+			[
+				["You've got more salvages to make, so MOVE IT!", "The Boss"]
+			]
+		],
+		["Yeah, yeah, I'm coming. No need to yell through the phone.", "TheoX"],
+		["...", "TheoX"],
+		["...What? Spit it out!", "The Boss"],
+		["It's just... well...", "TheoX"],
+		["_split", false, "WasGood", true, 
+			[
+				["...Have you seen some guy in a hoodie hanging around the restaurant lately?", "TheoX"],
+				["...Eh? A man in a Freddy hoodie? Oh, oh yeah!", "The Boss"]
+			],
+			[
+				["...Have you seen a weird person in a rabbit costume hanging around the restaurant lately?", "TheoX"],
+				["...Eh? A creepy girl in a rabbit costume? Oh, oh yeah!", "The Boss"]
+			]
+		],
+		["Yeah, the one who was loitering outside my restaurant! I called the cops and sent that jerk to the slammer.", "The Boss"],
+		["_split", false, "WasUltimate", true, 
+			[
+				["Some rabbit lady too...bah, some weirdos in this town!", "The Boss"]
+			],
+			[
+			]
+		],
+		["Wait, seriously? You actually got them arrested?", "TheoX"],
+		["C'mon! I got a business to run here, and the parking lot ain't free real estate!", "The Boss"],
+		["_split", false, "WasUltimate", true, 
+			[
+				["Besides, without those two around, you can focus on what REALLY matters: COLD HARD CASH!!", "The Boss"]
+			],
+			[
+				["Besides, without that chump around, you can focus on what REALLY matters: COLD HARD CASH!!", "The Boss"]
+			]
+		],
+		["Now move your butt! Time is money!", "The Boss"],
+		["_delay", 120],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["_split", false, "IsEvil", true, 
+			[
+				["...It looks like someone else is here.", ""],
+				["_func", [["addActor", 1, "sTalksprites_Vanny"]]],
+				["Well, well, WELL! Looks like you came around after all~!", "White Rabbit"],
+				["_split", true, "Night", 3,
+					[
+						["_func", [["setActor", 0]]],
+						["What did I say? I knew you'd make the right choice!", "White Rabbit"],
+						["_func", [["setActor", 2]]],
+						["...We've got a lot of catching up to do, though. Don't worry, I'll tell you what these things are tomorrow!", "White Rabbit", "White Rabbit"],
+						["_func", [["setActor", 1]]],
+						["So I'll be seeing you around, my brand new bestie! Mwwwwah!", "White Rabbit"]
+					],
+					
+					[
+						["_split", true, "Night", 4,
+							[
+								["_func", [["setActor", 3]]],
+								["That other guy is just SUCH a jerk, right? I couldn't BELIEVE he was talking to you like that!", "White Rabbit"],
+								["_func", [["setActor", 5]]],
+								["...Oh yeah, I was watching your conversation with him from the bushes last night, hope you didn't mind.", "White Rabbit"],
+								["_func", [["setActor", 3]]],
+								["Well, whatever! Now that HE'S out of the picture, you can get back to what REALLY matters here!", "White Rabbit"],
+								["_func", [["setActor", 0]]],
+								["There's only one more of these things left for you to collect. Be a doll and pick it up for me, will you?", "White Rabbit"],
+								["_func", [["setActor", 5]]],
+								["I'll be sure to reward you HANDSOMELY if you do~!", "White Rabbit"]
+							],
+							
+							[
+								["_func", [["setActor", 2]]],
+								["...I'm honestly a little surprised by that, considering what I told you about last night...but hey, I'm not one to complain!", "White Rabbit"],
+								["_func", [["setActor", 5]]],
+								["You know...I think you deserve a reward! Why don't you come back here tomorrow? I promise it'll be worth it!", "White Rabbit"],
+								["_func", [["setActor", 1]]],
+								["See you then! Mwwwwah!", "White Rabbit"]
+							]
+						]
+					]
+				],
+				["_func", [["removeActor"]]], 
+				["...And off she goes.", ""]
+			],
+					
+			[
+				["_split", false, "IsGood", true, 
+					[
+						["...It looks like someone else is here.", ""],
+						["_func", [["addActor", 0, "sTalksprites_Michael"]]],
+						["...Thank you for making the right decision.", "Hooded Man"],
+						["_split", true, "Night", 3,
+							[
+								["_func", [["setActor", 2]]],
+								["That girl can be...a bit much, can't she?", "Hooded Man"],
+								["_func", [["setActor", 0]]],
+								["Regardless, I suppose I ought to properly introduce myself. My name is Michael.", "Michael"],
+								["_func", [["setActor", 3]]],
+								["If it isn't too much trouble, I ask that you continue to collect those masks.", "Michael"],
+								["_func", [["setActor", 2]]],
+								["...You ARE already halfway there, so I imagine it won't be too difficult.", "Michael"],
+								["_func", [["setActor", 1]]],
+								["I understand last night may have not been the best introduction...but if you do choose to help me with this, I would be immensely grateful.", "Michael"],
+								["_func", [["setActor", 3]]],
+								["...I hope to see you make the right choice.", "Michael"]
+							],
+							
+							[
+								["_split", true, "Night", 4,
+									[
+										["_func", [["setActor", 2]]],
+										["I must apologize if I came off as rude last night...I just felt I needed to be a bit firm if I were to fully convince you.", "Hooded Man"],
+										["_func", [["setActor", 1]]],
+										["...And, well...it worked in the end, didn't it?", "Hooded Man"],
+										["_func", [["setActor", 2]]],
+										["...There IS only one left, so I imagine it won't be too difficult.", "Hooded Man"],
+										["_func", [["setActor", 1]]],
+										["I understand the last few nights may have not been the best introduction...but if you do choose to help me with this, I would be immensely grateful.", "Hooded Man"],
+										["_func", [["setActor", 3]]],
+										["...I hope to see you make the right choice.", "Hooded Man"]
+									],
+									
+									[
+										["_func", [["setActor", 2]]],
+										["...I would've certainly liked if you had made it about three nights sooner, but I suppose I can't complain.", "Hooded Man"],
+										["_func", [["setActor", 0]]],
+										["Regardless, I suppose I ought to properly introduce myself. My name is Michael.", "Michael"],
+										["_func", [["setActor", 2]]],
+										["...And if it's not too much trouble, I have a small request.", "Michael"],
+										["_func", [["setActor", 3]]],
+										["Meet me here again, tomorrow night. I have a bit of work left to do, and I would like you to help me do it.", "Michael"],
+										["_func", [["setActor", 5]]],
+										["You went through the work of gathering all four of those masks, after all...so I figure we ought to put them to good use.", "Michael"],
+										["_func", [["setActor", 1]]],
+										["I'll be sure to supply you with all the necessary tools tomorrow. I hope to see you there.", "Michael"]
+									]
+								]
+							]
+						],
+						["_func", [["removeActor"]]], 
+						["...And off he goes.", ""]
+					],
+					
+					[
+					]
+				]
+			]
+		],
+			
+		["_split", false, "WasGood", true, 
+			[
+				["_split", false, "WasUltimate", true, 
+					[
+						["...Well, that's one way to end an argument. A very... loud way.", "TheoX"]
+					],
+					[
+						["...Man... and I was actually starting to get used to him.", "TheoX"]
+					]
+				]
+			],
+			[
+				["...Maybe it's for the best. She was... a LOT creepy.", "TheoX"]
+			]
+		],
+		["_split", true, "Night", 5, 
+			[
+				["...Well, I made it through the week. That's enough of an achievement for today. I'm going home.", "TheoX"],
+				["_split", false, "HasTalbert", true, 
+					[
+						["_money"]
+					],
+					[
+						["_split", false, "IsGood", true,
+							[
+								["_func", [["night6", "michael"]]]
+							],
+							[
+								["_split", false, "IsEvil", true,
+									[
+										["_func", [["night6", "vanny"]]]
+									],
+									[
+										["_func", [["credits"]]]
+									]
+								]
+							]
+						]
+					]
+				]
+			],
+			[
+				["...Right. Enough standing around. I've still got a shift to finish.", "TheoX"],
+				["_func", [["salvage"]]]
+			]
+		]
+	]
+}
+"M N4 Vanny"
+{"DIALOGUE":
+	[
+		["Can you guess who it is?", ""],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Third verse, same as the first! I'm so happy, I could burst!", "White Rabbit"],
+		["...Right, uh... here's the clown thing you asked for.", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["Ohh, so THAT'S where she was hiding!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Heehee, well, I'm sure she'll be happy to be back with family now!", "White Rabbit"],
+		["Right. So...", "TheoX"],
+		["About what you said yesterday...", "TheoX"],
+		["_func", [["setActor", 2]]],
+		["Eh?", "White Rabbit"],
+		["You said you wanted to tell me more about the animatronics.", "TheoX"],
+		["Like, why THESE ones are so... special, I guess.", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["Ooh, THAT! Of course, of course! I did promise you, didn't I?", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["And, haha...someone would have to be a real JERK to break a promise, wouldn't they?", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...So, uh...which one did you wanna learn about?", "White Rabbit"],
+		["Well, I guess I wanna know what's up with that rabbit.", "TheoX"],
+		["First off, it smells like a dumpster that's been left out in the sun. And the way it stares at me... yeah, it's way creepier than the others.", "TheoX"],
+		["...And somehow, he's your favorite. That's the part I don't get.", "TheoX"],
+		
+		["_func", [["setActor", 1]]],
+		["Well, well, don't you know me well? You couldn't have picked a better one to ask about!", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["The other two have been through a lot, but Springtrap? Hoo BOY, he's seen it ALL!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["He's half the duo that started this whole company! Always a sideshow...but boy, what a sideshow it was!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["He might not have been the face of the place, but real Fazbear aficionados like me know the truth...he was the REAL backbone of all of this.", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Nobody put things into action like he did! Knew things like he did! Reshaped the world to his very own like he did!", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Ahhh, he's so dreamy...", "White Rabbit"],
+		["...Just checking: we're still talking about an animatronic, right?", "TheoX"],
+		["_func", [["setActor", 2]]],
+		["...Oh, of course, of course! An animatronic, yeah...", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["Though, personally...I like to think of him as a LOT more than that.", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["It's really a shame though, isn't it? He spent so long in the big guy's shadow, he never got a chance to shine...", "White Rabbit"],
+		["The big guy, huh? Sounds like a real ray of sunshine.", "TheoX"],
+		["You said he was part of a duo. Is the other one the last one you wanted?", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["Oh, pfft, nah. Nobody knows what happened to that one. Not even me!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["HE'S not the important one here, though...mweeheehee...", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Anyway, have I talked your ear off enough now? Don't forget, you still have one more to find!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["Just one more, and it'll alllll come together...", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["...So I hope you're looking forward to tomorrow as much as I am! Mwwwwwah!", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness yet again.", ""],
+		["A chance to shine...", "TheoX"],
+		["...Wait, is THAT why she wants me to collect them? So they can get another shot in the spotlight?", "TheoX"],
+		["I mean... that's a lot more reasonable than what I thought she was after.", "TheoX"],
+		["...Maybe she's not THAT bad after all...? ...Maybe.", "TheoX"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M N2 Ultimate"
+{"DIALOGUE":
+	[
+		["There's...two people outside?", ""],
+		["...It seems that they're arguing.", ""],
+		["_func",
+			[
+				["addActor", 5, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_MissingChild", 1], 
+				["fadeMusic", "musMidnight_MissingChild", 1, 0]
+			]
+		],
+		
+		["If you knew what was good for you, you'd leave him to me. Neither of you have any idea what you're getting yourselves into here.", "Hooded Man"],
+		["_func", [["switchActor", [6, 1], "sTalksprites_Vanny"]]],
+		["What, so YOU can boss him around? Fat chance! You REEK of ulterior motives!", "White Rabbit"],
+		["_func", [["setActor", 7]]],
+		["...In fact, you reek in general. Jeez, why do you smell like that?", "White Rabbit"],
+		["...Uh, hello? Are you two... done arguing, or should I come back later?", "TheoX"],
+		["_skip"],
+		["_func", [["switchActor", [1, 0]]]],
+		["...Ah, there you are! Yes, I was hoping to-", "Hooded Man"],
+		["_func", [["switchActor", [1, 1]]]],
+		["Well hel-LO there, gorgeous! Yes, you're just who I wanted to see!", "White Rabbit"],
+		["_func", [["switchActor", [5, 0]]]],
+		["Wha- Hey, I was talking!", "Hooded Man"],
+		["_func", [["switchActor", [3, 1]]]],
+		["Ladies first, stinky! It's not like you had anything worthwhile to say, anyhow...", "White Rabbit"],
+		["Okay, can someone PLEASE tell me what's going on?", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["Well boy, am I GLAD you asked! See, you've got a little something I want.", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...Well, you got a LOT, actually, but whatever that other stuff you brought home with you was doesn't matter to me right now.", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["You know that green, moldy bunny guy you salvaged? See, funny thing...he actually belongs to ME.", "White Rabbit"],
+		["_func", [["switchActor", [2, 0]]]],
+		["Under what circumstances!? You know neither of you should be handling that...that thing!", "Hooded Man"],
+		
+		["_func", [["setActor", 1]]],
+		["Listen, er...what was your name?", "Hooded Man"],
+		["...I'm TheoX. TX for short, if that's easier.", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["...Yes, TheoX.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["I know we got off on the wrong foot, but I need to make one thing clear.", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["Certain things at this company are not to be trifled with. That rabbit is very much one of them.", "Hooded Man"],
+		["_func", [["switchActor", [2, 1]]]],
+		["...Do you mean Springtrap, or do you mean me?", "White Rabbit"],
+		["_func", [["switchActor", [0, 0]]]],
+		["I understand that you're new around here. Consider yourself lucky that you still have time to change course.", "Hooded Man"],
+		["_func", [["setActor", 4]]],
+		["Being around as long as I have, I know I have my share fair of regrets. If I were in your shoes, well...", "Hooded Man"],
+		["_func", [["setActor", 0]]],
+		["...I would've loved to get out while I still had the chance.", "Hooded Man"],
+		["_func", [["switchActor", [4, 1]]]],
+		["Are you...threatening him?", "White Rabbit"],
+		["_func", [["switchActor", [1, 0]]]],
+		["I am only warning you. Both of you.", "Hooded Man"],
+		
+		["_func", [["setActor", 5]]],
+		["If you continue down this path, touching things that should not be touched...", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["...I feel you won't be happy when they come back to bite you.", "Hooded Man"],
+		["_func", [["switchActor", [5, 1]]]],
+		["Tch...you would know a thing about bites, wouldn't you?", "White Rabbit"],
+		["_func", [["switchActor", [0, 0]]]],
+		["...Excuse me?", "Hooded Man"],
+		["_func", [["switchActor", [2, 1]]]],
+		["Oh, c'mon, what's with that look? It was just a joke...", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["Oh well...you get the picture, don't you, TheoX?", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["You've got two choices here! You can go along with me...or you can bore yourself to death with whatever THAT guy's got planned.", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["I have a feeling you'll make the right choice in the end.", "White Rabbit"],
+		["_func",
+			[
+				["setObject", "oTalksprite", "sprite_index", [true, "sNOTHING"]],
+				["removeActor"],
+				["fadeMusic", "musMidnight_MissingChild", 0, 1000]
+			]
+		],
+		
+		["...And, just like that, the mysterious white rabbit hopped, skipped and jumped back into the darkness.", ""],
+		["_func",[["addActor", 4, "sTalksprites_Michael"]]],
+		["...Phew. Good riddance.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Listen, er...TheoX, was it?", "Hooded Man"],
+		["_func", [["setActor", 2]]],
+		["I like to believe you have good intentions with...whatever it is you're doing here, even if I do not fully understand them.", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["In fact, I appreciate that you brought that mask back with you. If you happen to find any more, I would love to take them off your hands.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Just...steer clear of that rabbit, will you?", "Hooded Man"],
+		["_func", [["setActor", 4]]],
+		["You'll be better off if you don't get your hands dirty.", "Hooded Man"],
+		["_func",[["removeActor"]]],
+		
+		["...And the hooded man takes his leave as well.", ""],
+		["Okay, I barely understood half of that, and somehow I got a whole speech.", "TheoX"],
+		["Can I get one straight answer around here? (Seriously, why is everyone so vague...?)", "TheoX"],
+		["I was only doing this for the money in the first place...", "TheoX"],
+		["But if BOTH of them want these things that badly... maybe they're worth more than I thought?", "TheoX"],
+		["...Whatever. I'll figure this out later. Right now, back to work.", "TheoX"],
+		["_func", [["salvage"]]]
+	]
+}
+"M N2 Ultimate"
+{"DIALOGUE":
+	[
+		["There's...two people outside?", ""],
+		["...It seems that they're arguing.", ""],
+		["_func",
+			[
+				["addActor", 5, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_MissingChild", 1], 
+				["fadeMusic", "musMidnight_MissingChild", 1, 0]
+			]
+		],
+		
+		["If you knew what was good for you, you'd leave him to me. Neither of you have any idea what you're getting yourselves into here.", "Hooded Man"],
+		["_func", [["switchActor", [6, 1], "sTalksprites_Vanny"]]],
+		["What, so YOU can boss him around? Fat chance! You REEK of ulterior motives!", "White Rabbit"],
+		["_func", [["setActor", 7]]],
+		["...In fact, you reek in general. Jeez, why do you smell like that?", "White Rabbit"],
+		["...Uh, hello? Are you two... done arguing, or should I come back later?", "TheoX"],
+		["_skip"],
+		["_func", [["switchActor", [1, 0]]]],
+		["...Ah, there you are! Yes, I was hoping to-", "Hooded Man"],
+		["_func", [["switchActor", [1, 1]]]],
+		["Well hel-LO there, gorgeous! Yes, you're just who I wanted to see!", "White Rabbit"],
+		["_func", [["switchActor", [5, 0]]]],
+		["Wha- Hey, I was talking!", "Hooded Man"],
+		["_func", [["switchActor", [3, 1]]]],
+		["Ladies first, stinky! It's not like you had anything worthwhile to say, anyhow...", "White Rabbit"],
+		["Okay, can someone PLEASE tell me what's going on?", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["Well boy, am I GLAD you asked! See, you've got a little something I want.", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...Well, you got a LOT, actually, but whatever that other stuff you brought home with you was doesn't matter to me right now.", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["You know that green, moldy bunny guy you salvaged? See, funny thing...he actually belongs to ME.", "White Rabbit"],
+		["_func", [["switchActor", [2, 0]]]],
+		["Under what circumstances!? You know neither of you should be handling that...that thing!", "Hooded Man"],
+		
+		["_func", [["setActor", 1]]],
+		["Listen, er...what was your name?", "Hooded Man"],
+		["...I'm TheoX. TX for short, if that's easier.", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["...Yes, TheoX.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["I know we got off on the wrong foot, but I need to make one thing clear.", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["Certain things at this company are not to be trifled with. That rabbit is very much one of them.", "Hooded Man"],
+		["_func", [["switchActor", [2, 1]]]],
+		["...Do you mean Springtrap, or do you mean me?", "White Rabbit"],
+		["_func", [["switchActor", [0, 0]]]],
+		["I understand that you're new around here. Consider yourself lucky that you still have time to change course.", "Hooded Man"],
+		["_func", [["setActor", 4]]],
+		["Being around as long as I have, I know I have my share fair of regrets. If I were in your shoes, well...", "Hooded Man"],
+		["_func", [["setActor", 0]]],
+		["...I would've loved to get out while I still had the chance.", "Hooded Man"],
+		["_func", [["switchActor", [4, 1]]]],
+		["Are you...threatening him?", "White Rabbit"],
+		["_func", [["switchActor", [1, 0]]]],
+		["I am only warning you. Both of you.", "Hooded Man"],
+		
+		["_func", [["setActor", 5]]],
+		["If you continue down this path, touching things that should not be touched...", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["...I feel you won't be happy when they come back to bite you.", "Hooded Man"],
+		["_func", [["switchActor", [5, 1]]]],
+		["Tch...you would know a thing about bites, wouldn't you?", "White Rabbit"],
+		["_func", [["switchActor", [0, 0]]]],
+		["...Excuse me?", "Hooded Man"],
+		["_func", [["switchActor", [2, 1]]]],
+		["Oh, c'mon, what's with that look? It was just a joke...", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["Oh well...you get the picture, don't you, TheoX?", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["You've got two choices here! You can go along with me...or you can bore yourself to death with whatever THAT guy's got planned.", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["I have a feeling you'll make the right choice in the end.", "White Rabbit"],
+		["_func",
+			[
+				["setObject", "oTalksprite", "sprite_index", [true, "sNOTHING"]],
+				["removeActor"],
+				["fadeMusic", "musMidnight_MissingChild", 0, 1000]
+			]
+		],
+		
+		["...And, just like that, the mysterious white rabbit hopped, skipped and jumped back into the darkness.", ""],
+		["_func",[["addActor", 4, "sTalksprites_Michael"]]],
+		["...Phew. Good riddance.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Listen, er...TheoX, was it?", "Hooded Man"],
+		["_func", [["setActor", 2]]],
+		["I like to believe you have good intentions with...whatever it is you're doing here, even if I do not fully understand them.", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["In fact, I appreciate that you brought that mask back with you. If you happen to find any more, I would love to take them off your hands.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Just...steer clear of that rabbit, will you?", "Hooded Man"],
+		["_func", [["setActor", 4]]],
+		["You'll be better off if you don't get your hands dirty.", "Hooded Man"],
+		["_func",[["removeActor"]]],
+		
+		["...And the hooded man takes his leave as well.", ""],
+		["Okay, I barely understood half of that, and somehow I got a whole speech.", "TheoX"],
+		["Can I get one straight answer around here? (Seriously, why is everyone so vague...?)", "TheoX"],
+		["I was only doing this for the money in the first place...", "TheoX"],
+		["But if BOTH of them want these things that badly... maybe they're worth more than I thought?", "TheoX"],
+		["...Whatever. I'll figure this out later. Right now, back to work.", "TheoX"],
+		["_func", [["salvage"]]]
+	]
+}
+"M N5 Vanny"
+{"DIALOGUE":
+	[
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["...Oh, you beautiful, BEAUTIFUL little thing, you!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["You really got them...ALL of them...", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Oh, I'm so happy, I could KISS you!", "White Rabbit"],
+		["Wait... what?", "TheoX"],
+		["...Anyway, I did my part. So... about that reward you promised...", "TheoX"],
+		["_func", [["setActor", 4]]],
+		["...Reward?", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["OH, right! Teehee, I nearly forgot!", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Yes, yes...I've got all the pieces I need now...I should be able to get it together for you in no time!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["...If you can give me a day.", "White Rabbit"],
+		["Hold on... it's NOT money?", "TheoX"],
+		["(...I knew this was too good to be true.)", "TheoX"],
+		["_func", [["setActor", 2]]],
+		["Cash? Fahaha, don't make me laugh! It's something WAY better than that!", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Once you get it, you'll feel like your whole life has been leading up to it! It's...it's priceless!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["I'd even go as far to say it's to DIE for!", "White Rabbit"],
+		["You know, saying it like THAT isn't exactly convincing me to come back tomorrow.", "TheoX"],
+		["_func", [["setActor", 2]]],
+		["Oh, calm down, it's only a joke...", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["Really though, come back here tomorrow, 12 AM. You will NOT wanna miss what I have for you.", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness...for what may be the final time.", ""],
+		["The restaurant's not even open tomorrow, though...", "TheoX"],
+		["...But I didn't come this far just to quit now, did I?", "TheoX"],
+		["Alright. Let's see what you have planned.", "TheoX"],
+		
+		["_split", false, "HasTalbert", true, 
+			[
+				["_money"]
+			],	
+			[
+				["_func", [["night6", "vanny"]]]
+			]
+		]
+	]
+} 
+"M N5 Micheal"
+{"DIALOGUE":
+	[
+		["_func",
+			[
+				["addActor", 0, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["...And so you came through.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["...Thank you. I knew you were the one for this job.", "Michael"],
+		["Yeah, yeah, don't mention it. I only had to risk my neck a couple of times.", "TheoX"],
+		["So, uh... that's everything, right? You've got all the masks?", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["...", "Michael"],
+		["There's more to this, isn't there? I knew there was a catch.", "TheoX"],
+		["_func", [["setActor", 4]]],
+		["...Yes. I'm afraid our work here is not quite done.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["First and foremost, you're going to need this.", "Michael"],
+		["Michael shuffles around in his pockets before pulling something out, leaning forward and placing it in your hands.", ""],
+		["It's...a portable game console?", ""],
+		["Sorry, I lost you at 'portable game console'. What?", "TheoX"],
+		
+		["_func", [["setActor", 0]]],
+		["Remember what I told you about the arcade cabinets a few nights ago?", "Michael"],
+		["_func", [["setActor", 2]]],
+		["I have cause to believe the same properties apply even to a device like this.", "Michael"],
+        ["_func", [["setActor", 3]]],
+		["We'll need it to contact that...old friend I told you about.", "Michael"],
+		["And the masks? What are those for, then?", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["Those are to draw him out.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["I understand that you do not have a shift tomorrow, but I must ask that you humor me and come in anyway. Same time as your regular shift.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["And it MUST be tomorrow, to be clear. There won't be another chance to do this for a long, long time. Understand?", "Michael"],
+		["I, uh... that's a pretty big thing to ask.", "TheoX"],
+		["...Yeah. Okay. I'll be there.", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["Wonderful. Now, go home and rest...the last thing you'll want to do tomorrow is doze off.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["And do not. Forget. The handheld.", "Michael"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["And so, Michael returns to the darkness. For a moment, he stops, looks you in the eye, and nods, before continuing on his way.", ""],
+		["There's a lot that could go wrong tomorrow, but in spite your natural reservations...", ""],
+		["...You steel yourself, and prepare for what's to come.", ""],
+		
+		["_split", false, "HasTalbert", true, 
+			[
+				["_money"]
+			],
+			[
+				["_func", [["night6", "michael"]]]
+			]
+		]
+	]
+} 
+"M N4 Ultimate"
+{"DIALOGUE":
+	[
+		["...It's her.", ""],
+		["_func",
+			[
+				["addActor", 7, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Alright you jerk, give it up! What's your angle here!?", "White Rabbit"],
+		["My... angle? What angle?", "TheoX"],
+		["_func", [["setActor", 6]]],
+		["Don't play dumb with me! I KNOW you're up to something!", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["Do you REALLY expect me to believe the whole newbie schtick? Huh?", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Some guy just shows up someday, and somehow knows exactly what to grab, and exactly how to deal with it?", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["No! You're...you're someone else! I dunno who, but I know you are!", "White Rabbit"],
+		["_func", [["setActor", 4]]],
+		["Because if you weren't...", "White Rabbit"],
+		["_func", [["setActor", 7]]],
+		["Springtrap would've GUTTED YOU LIKE A FISH by now!", "White Rabbit"],
+		["(I'm getting interrogated for doing my job now? Jeez, can't win here.)", "TheoX"],
+		["...Listen, lady, I didn't even know this place existed until a job counselor sent me here. I just needed work.", "TheoX"],
+		["I'm just some guy trying to get paid. That's it. No secret plan.", "TheoX"],
+		["_func", [["setActor", 2]]],
+		["Oh, reeeeaaaally? So you mean to tell me you don't know ANYTHING about the company's history?", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["The bite, the BIG bite, the Freddy Faz-Cola recall, the MCI...NONE of that rings a bell?", "White Rabbit"],
+		["The M-C-what now?", "TheoX"],
+		["_func", [["setActor", 4]]],
+		["...Uh, yeah. The MCI.", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...Surely you've at least heard of THAT, right?", "White Rabbit"],
+		["Uh... no? Should I have?", "TheoX"],
+		["_func", [["setActor", 4]]],
+		["...You mean to tell me you haven't heard of the single most infamous event in this company's entire history?", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Tch, I should've figured... After all, if you DID, I doubt you would still be...", "White Rabbit"],
+		["...", "White Rabbit"],
+		["_func", [["setActor", 4]]],
+		["...You know what?", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Why don't I tell you about it?", "White Rabbit"],
+		
+		["_prescripted_sequence", "mci"],
+		
+		["_func", [["setActor", 0]]],
+		["Haha, that's right! You've been housing a killer in these walls this ENTIRE time!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["_skip"],
+		["Bet you'll think twice about handling those animatronics now... Because guess what? All of them are ALSO...", "White Rabbit"],
+		["_func", [["stopSound", "musMidnight_Vanny"]]],
+		["Haunted? Yeah... I've heard about that.", "TheoX"],
+		["_func", [["setActor", 4]]],
+		["...What?", "White Rabbit"],
+		["I read an article about the missing kids during my first shift, actually.", "TheoX"],
+		["_skip"],
+		["...B-But you said you didn't-", "White Rabbit"],
+		["I knew about the incident. I just didn't know everyone called it... whatever those letters were.", "TheoX"],
+		["_func", [["playSound", "sfxMetalImpact", 10, false], ["setActor", 7]]],
+		["You total JERK! You couldn't have LED with that?!", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Great, so this whole story was for NOTHING! Why did I even bother showing up!?", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...Okay, fine. No more dressing this up. Let me make this simple.", "White Rabbit"],
+		["_func", [["setActor", 4]]],
+		["Keep your hands off those robots. They're not yours to keep.", "White Rabbit"],
+		["_func", [["removeActor"]]],
+		
+		["...Deflated, the white rabbit returns to the darkness.", ""],
+		["I didn't know THAT thing was the killer, though. ...That's a pretty important detail to leave out.", "TheoX"],
+		["Creepy... but whatever she wants with him might be even worse. Somehow.", "TheoX"],
+		["I hate being stuck in the middle of this... but hey, I did take the job. Guess that's on me.", "TheoX"],
+		["...", "TheoX"],
+		["...Well, it's too late to back out now. And I'm DEFINITELY not handing these things over to her.", "TheoX"],
+		["There's only one more of these things left, right?", "TheoX"],
+		["...Might as well finish the set, right? What could possibly go wrong? (Please don't answer that.)", "TheoX"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M N2 Vanny"
+{"DIALOGUE":
+	[
+		["Two shifts down...", "TheoX"],
+		["I'm finally starting to get the hang of this.", "TheoX"],
+		["_skip"],
+		["Hopefully that's all the surprises for tonight-", "TheoX"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Ah, THERE you are~!", "White Rabbit"],
+		["AAH—! WHAT THE-", "TheoX"],
+		["_effect", 0, 5, "Shake"],
+		["Dude! What the hell is your problem?!", "TheoX"],
+		["_effect", 0, 33, "Shake"],
+		["_func", [["setActor", 2]]],
+		["Awww, is that really any way to greet a fellow fan?", "White Rabbit"],
+		["A fellow... fan? Of WHAT?", "TheoX"],
+		["_func", [["setActor", 3]]],
+		["C'mon, you aren't fooling me, Mr. Just-So-Happened-To-Salvage-The-One-And-Only-Springtrap-Last-Night!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Nobody takes someone like HIM home with them unless they know exactly who he is.", "White Rabbit"],
+		["...Springtrap? What are you even talking about?", "TheoX"],
+		["_func", [["setActor", 3]]],
+		["You knooooow...the yellow rabbit? The spring bunny?", "White Rabbit"],
+		["You mean that... beat-up green rabbit thing?", "TheoX"],
+		["I thought I could sell it for parts or something. Didn't exactly look like a collector's item.", "TheoX"],
+		["_func", [["setActor", 4]]],
+		["...Wooow. You really DON'T know what you've got on your hands here, huh?", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["...Teehee.", "White Rabbit"],
+		
+		["Okay, who ARE you? And... what ARE you?", "TheoX"],
+		["_func", [["setActor", 2]]],
+		["Oh, I dunno...I guess you could call me a collector!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["Yeah...a collector. I'm a big fan of Freddy's memoribilia, and as for the animatronics...", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Heehee...well...I'm a PARTICULARLY big fan of them~!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["That 'raggedy old green thing' you salvaged is actually quite the collector's item! Real one-of-a-kind stuff right there.", "White Rabbit"],
+		["So... you want to buy it from me? That's the whole thing?", "TheoX"],
+		["_func", [["setActor", 2]]],
+		["Yes! ...But not yet.", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["See, as a...collector...just one animatronic isn't enough for me. I need the whole set.", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Ol' Springy's just the first...there's four in total!", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["The rest are gonna be just as well-hidden, but you should find 'em all at the other Freddy's locations.", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...If you plan on visiting them like you did last night, at least.", "White Rabbit"],
+		["...", "TheoX"],
+		["...So, how much are we talking?", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["Oh, we can discuss your reward AFTER you have all four of them!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["I just wanna make sure you're as dedicated to this as I am.", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Until then, I'll see ya around, cutie~!", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["...And, just as suddenly as she appeared, the mysterious white rabbit disappeared into the darkness.", ""],
+		["...Did she just call me 'cutie'?", "TheoX"],
+		["Well... if she's actually paying...", "TheoX"],
+		["I guess I can think about it. Got plenty of time before the next shift...", "TheoX"],
+		["For now, though... I've still got a job to finish.", "TheoX"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M N3 Micheal"
+{"DIALOGUE":
+	[
+		["(Oh, it's the hooded guy again. Great.)", "TheoX"],
+		["_func",
+			[
+				["addActor", 0, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["Ah, hello again. I was hoping I'd see you.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["...I see you have yourself another one of the masks.", "Michael"],
+		["Uh, yeah. Here you go.", "TheoX"],
+		["_func", [["setActor", 2]]],
+		["Yes, excellent...I had a feeling I could count on you.", "Michael"],
+		["So, uh... are you ever gonna tell me what's actually going on with these masks?", "TheoX"],
+		["Getting this thing was a whole mess... first the arcade cabinet, then one of those puppet things, then... honestly, long story.", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["...Puppet?", "Michael"],
+		["Yeah, like the one here. Except this one didn't seem nearly as interested in killing me. It just... gave me the mask.", "TheoX"],
+		["_func", [["setActor", 2]]],
+		["That's...hmm.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["(...Well, there's certainly some purpose behind it...but still, it seems...unlike her. Why would she be so willing to give them up...?)", "Michael"],
+		["Uh... you good? You look like you're thinking really hard.", "TheoX"],
+		["_func", [["setActor", 1]]],
+		["...Oh, it's nothing.", "Michael"],
+		["_func", [["setActor", 4]]],
+		["It's just...not often the puppets are so trusting, you know. If they're so willing to work with you...", "Michael"],
+		["_func", [["setActor", 1]]],
+		["Well, I suppose you were the right choice for this job after all.", "Michael"],
+		
+		["_func", [["setActor", 2]]],
+		["Believe it or not, I've actually tried to gather the masks myself on a fair few occasions. Though the Marionette...", "Michael"],
+		["_func", [["setActor", 4]]],
+		["...Well, she doesn't like me very much.", "Michael"],
+		["Wait, so the robots can actually hold a grudge?", "TheoX"],
+		["_func", [["setActor", 1]]],
+		["The robots are...well, spirited, let's just call them that.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["Hell, I suppose that goes for all the technology around here. Surely you've noticed yourself with those arcade cabinets.", "Michael"],
+		["Yeah. Uh... one of them gave me a present. Still not sure what to do with that.", "TheoX"],
+		["Actually, what's up with that, anyway?", "TheoX"],
+		["_func", [["setActor", 1]]],
+		["The electronics here are especially susceptible to...well, interference, you could call it.", "Michael"],
+		["_func", [["setActor", 4]]],
+		["Easily influenced by outside forces, to a point that they almost act like a medium.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["So who knows? Maybe that arcade cabinet was trying to tell you something.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["And given that you found this mask...I suppose the message got through.", "Michael"],
+		["...", "TheoX"],
+		["_func", [["setActor", 0]]],
+		["...Ah, I apologize. I imagine all of this seems a bit...out there.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["Regardless, you've done well, but we've still work to do. I hope to see you again tomorrow.", "Michael"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And, just as suddenly as he appeared, the mysterious hooded man disappeared into the darkness.", ""],
+		["And he STILL hasn't explained what these masks are for. Awesome.", "TheoX"],
+		["Eh, I'll ask again tomorrow. Maybe he'll actually answer this time.", "TheoX"],
+		["For now, back to work. Can't get fired on my first week.", "TheoX"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M N3 Ultimate"
+{"DIALOGUE":
+	[
+		["...That man from last night is back.", ""],
+		["_func",
+			[
+				["addActor", 2, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["You know...I can't help but wonder what it is you're trying to accomplish here.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Is your boss giving you a bonus for these? Are you just...curious what might happen?", "Hooded Man"],
+		["_func", [["setActor", 2]]],
+		["I just...struggle to see what your motive is here, especially when I doubt you even know what these things even are.", "Hooded Man"],
+		["_func", [["setActor", 0]]],
+		["...The rabbit, for example. Do you know who - or what, exactly - he is?", "Hooded Man"],
+		["Look, I don't know exactly what they are, but I've been handling things so far. I'm not asking you to babysit me.", "TheoX"],
+		["_func", [["setActor", 1]]],
+		["I'm more concerned with what consequences freeing him and the others will have.", "Hooded Man"],
+		["_func", [["setActor", 4]]],
+		["...Consequences you clearly don't grasp the weight of.", "Hooded Man"],
+		
+		["_func", [["setActor", 0]]],
+		["...", "Hooded Man"],
+		["_func", [["setActor", 2]]],
+		["...Listen. Let me tell you about this...friend I once knew.", "Hooded Man"],
+		["_func", [["setActor", 0]]],
+		["He was a bit rough around the edges, made plenty of mistakes...but he had a good heart.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Always wanted to do the right thing, you know? And I liked that about him.", "Hooded Man"],
+		["_func", [["setActor", 5]]],
+		["...Yet he was also horribly stubborn. He had this hare-brained plan, and he insisted he do it all himself. \"His cross to bear\", so he said.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["He became obsessed. Fully submerged in his work.", "Hooded Man"],
+		["_func", [["setActor", 2]]],
+		["Maybe because he was in over his head, or maybe just to try and drown out his guilt...", "Hooded Man"],
+		["_func", [["setActor", 0]]],
+		["...But soon, he began meddling with forces far outside his control.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Do you want to know what happened to him?", "Hooded Man"],
+		["_func", [["setActor", 4]]],
+		["...He turned up dead. His brains splattered across the walls of his study.", "Hooded Man"],
+		["_func", [["setActor", 0]]],
+		["Maybe you won't realize it now, maybe you won't even realize it until after it's too late...", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["...But you'll come to realize these things were sealed away for a reason.", "Hooded Man"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And so, the man vanishes back into the darkness yet again. His stare seems to pierce right through you as he walks away...", ""],
+		["...Creepy. Does anyone around here know how to give a straight answer?", "TheoX"],
+		["Who does this guy think he is, telling me what to do? He's not the one paying me.", "TheoX"],
+		["And acting like I can't handle myself... come on, I'm not THAT useless.", "TheoX"],
+		["Whatever. If I'm gonna keep doing this, it's gonna be on my terms.", "TheoX"],
+		["Maybe if I stick around long enough, I'll finally figure out what the hell is going on here.", "TheoX"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M N1"
+{"DIALOGUE":
+	[
+		["Well... one shift down. Not too bad.", "TheoX"],
+		["_skip"],
+		["Now I can go home, sit down, and do absolutely NOTHING for a while-", "TheoX"],
+		["_delay", 120],
+		["_func", [["playSound", "sfxPhoneRing", 10, true]]],
+		["Oh, come ON.", "TheoX"],
+		["_func",
+			[
+				["stopSound", "sfxPhoneRing"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		["_delay", 120],
+		
+		["Ring ring! Hey, is this stupid thing on?", "The Boss"],
+		["_func", [["playMusic", "musMidnight_TheBoss", 0.5]]],
+		["Hey, stooge! Great work tonight or whatever.", "The Boss"],
+		["Big news! Your good-for-nothing coworker isn't picking up his calls, so it looks like you get to work overtime!", "The Boss"],
+		["Overtime?! Wait, I didn't agree to-", "TheoX"],
+		["Bah, quit your whining! You're still getting paid for this, you know.", "The Boss"],
+		["Go to the address I sent you! Some chump will explain the rest when you get there.", "The Boss"],
+		["Good luck or whatever!", "The Boss"],
+		["_skip", true],
+		["Hey! Wait! What about my-", "TheoX"],
+		["_delay", 120],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["...Welp. Guess I'm working overtime. There goes my evening.", "TheoX"],
+		["_func", [["salvage"]]]
+	]
+} 
+Grike (Advanced Guard Template):
+"Boatride"
+{"DIALOGUE":
+	[
+		["Dude.", "Grike"],
+		["I'm like. SO green.", "Grike"],
+		["I can see that, yes.", "Old Man"],
+		["Like I seriously don't think you appreciate how green I am.", "Grike"],
+	]
+} 
+"M N1"
+{"DIALOGUE":
+	[
+		["Well, that's one shift down...", "Grike"],
+		["_skip"],
+		["Now I can finally go home, kick back and-.", "Grike"],
+		["_delay", 120],
+		["_func", [["playSound", "sfxPhoneRing", 10, true]]],
+		["...Great.", "Grike"],
+		["_func",
+			[
+				["stopSound", "sfxPhoneRing"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		["_delay", 120],
+		
+		["Ring ring! Hey, is this stupid thing on?", "The Boss"],
+		["_func", [["playMusic", "musMidnight_TheBoss", 0.5]]],
+		["Hey, stooge! Great work tonight or whatever.", "The Boss"],
+		["Big news! Your good-for-nothing coworker isn't picking up his calls, so it looks like you get to work overtime!", "The Boss"],
+		["Overtime!? But I wasn't-", "Grike"],
+		["Bah, quit your whining! You're still getting paid for this, you know.", "The Boss"],
+		["Go to the address I sent you! Some chump will explain the rest when you get there.", "The Boss"],
+		["Good luck or whatever!", "The Boss"],
+		["_skip", true],
+		["Hey hey, wait, what about-", "Grike"],
+		["_delay", 120],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["...Guess I'm working overtime.", "Grike"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M Failed"
+{"DIALOGUE":
+	[
+		["Phew, got that over with...", "Grike"],
+		["_skip"],
+		["...Hey, where's...?", "Grike"],
+		["_delay", 120],
+		["_func", [["playSound", "sfxPhoneRing", 10, true]]],
+		["...It's the boss.", "Grike"],
+		["_func",
+			[
+				["stopSound", "sfxPhoneRing"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		["_delay", 120],
+		
+		["Ring ring, ring ring! Guess who, stooge!", "The Boss"],
+		["_func",[["playMusic", "musMidnight_TheBoss", 0.5]]],
+		["_split", true, "Night", 5, 
+			[
+				["...What are you still doing there!? The longer you stick around, the more I have to pay you, so GO HOME ALREADY!", "The Boss"]
+			],
+			[
+				["You've got more salvages to make, so MOVE IT!", "The Boss"]
+			]
+		],
+		["Yeah yeah, I'm on my way.", "Grike"],
+		["...", "Grike"],
+		["...What? Spit it out!", "The Boss"],
+		["It's just, uh...", "Grike"],
+		["_split", false, "WasGood", true, 
+			[
+				["...Have you seen a guy in a hoodie hanging around the restaurant recently?", "Grike"],
+				["...Eh? A man in a Freddy hoodie? Oh, oh yeah!", "The Boss"]
+			],
+			[
+				["...Have you seen a weirdo in a rabbit costume hanging around the restaurant recently?", "Grike"],
+				["...Eh? A creepy girl in a rabbit costume? Oh, oh yeah!", "The Boss"]
+			]
+		],
+		["Yeah, the one who was loitering outside my restaurant! I called the cops and sent that jerk to the slammer.", "The Boss"],
+		["_split", false, "WasUltimate", true, 
+			[
+				["Some rabbit lady too...bah, some weirdos in this town!", "The Boss"]
+			],
+			[
+			]
+		],
+		["What? Wait, seriously?", "Grike"],
+		["C'mon! I got a business to run here, and the parking lot ain't free real estate!", "The Boss"],
+		["_split", false, "WasUltimate", true, 
+			[
+				["Besides, without those two around, you can focus on what REALLY matters: COLD HARD CASH!!", "The Boss"]
+			],
+			[
+				["Besides, without that chump around, you can focus on what REALLY matters: COLD HARD CASH!!", "The Boss"]
+			]
+		],
+		["Now move your butt! Time is money!", "The Boss"],
+		["_delay", 120],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["_split", false, "IsEvil", true, 
+			[
+				["...It looks like someone else is here.", ""],
+				["_func", [["addActor", 1, "sTalksprites_Vanny"]]],
+				["Well, well, WELL! Looks like you came around after all~!", "White Rabbit"],
+				["_split", true, "Night", 3,
+					[
+						["_func", [["setActor", 0]]],
+						["What did I say? I knew you'd make the right choice!", "White Rabbit"],
+						["_func", [["setActor", 2]]],
+						["...We've got a lot of catching up to do, though. Don't worry, I'll tell you what these things are tomorrow!", "White Rabbit", "White Rabbit"],
+						["_func", [["setActor", 1]]],
+						["So I'll be seeing you around, my brand new bestie! Mwwwwah!", "White Rabbit"]
+					],
+					
+					[
+						["_split", true, "Night", 4,
+							[
+								["_func", [["setActor", 3]]],
+								["That other guy is just SUCH a jerk, right? I couldn't BELIEVE he was talking to you like that!", "White Rabbit"],
+								["_func", [["setActor", 5]]],
+								["...Oh yeah, I was watching your conversation with him from the bushes last night, hope you didn't mind.", "White Rabbit"],
+								["_func", [["setActor", 3]]],
+								["Well, whatever! Now that HE'S out of the picture, you can get back to what REALLY matters here!", "White Rabbit"],
+								["_func", [["setActor", 0]]],
+								["There's only one more of these things left for you to collect. Be a doll and pick it up for me, will you?", "White Rabbit"],
+								["_func", [["setActor", 5]]],
+								["I'll be sure to reward you HANDSOMELY if you do~!", "White Rabbit"]
+							],
+							
+							[
+								["_func", [["setActor", 2]]],
+								["...I'm honestly a little surprised by that, considering what I told you about last night...but hey, I'm not one to complain!", "White Rabbit"],
+								["_func", [["setActor", 5]]],
+								["You know...I think you deserve a reward! Why don't you come back here tomorrow? I promise it'll be worth it!", "White Rabbit"],
+								["_func", [["setActor", 1]]],
+								["See you then! Mwwwwah!", "White Rabbit"]
+							]
+						]
+					]
+				],
+				["_func", [["removeActor"]]], 
+				["...And off she goes.", ""]
+			],
+					
+			[
+				["_split", false, "IsGood", true, 
+					[
+						["...It looks like someone else is here.", ""],
+						["_func", [["addActor", 0, "sTalksprites_Michael"]]],
+						["...Thank you for making the right decision.", "Hooded Man"],
+						["_split", true, "Night", 3,
+							[
+								["_func", [["setActor", 2]]],
+								["That girl can be...a bit much, can't she?", "Hooded Man"],
+								["_func", [["setActor", 0]]],
+								["Regardless, I suppose I ought to properly introduce myself. My name is Michael.", "Michael"],
+								["_func", [["setActor", 3]]],
+								["If it isn't too much trouble, I ask that you continue to collect those masks.", "Michael"],
+								["_func", [["setActor", 2]]],
+								["...You ARE already halfway there, so I imagine it won't be too difficult.", "Michael"],
+								["_func", [["setActor", 1]]],
+								["I understand last night may have not been the best introduction...but if you do choose to help me with this, I would be immensely grateful.", "Michael"],
+								["_func", [["setActor", 3]]],
+								["...I hope to see you make the right choice.", "Michael"]
+							],
+							
+							[
+								["_split", true, "Night", 4,
+									[
+										["_func", [["setActor", 2]]],
+										["I must apologize if I came off as rude last night...I just felt I needed to be a bit firm if I were to fully convince you.", "Hooded Man"],
+										["_func", [["setActor", 1]]],
+										["...And, well...it worked in the end, didn't it?", "Hooded Man"],
+										["_func", [["setActor", 2]]],
+										["...There IS only one left, so I imagine it won't be too difficult.", "Hooded Man"],
+										["_func", [["setActor", 1]]],
+										["I understand the last few nights may have not been the best introduction...but if you do choose to help me with this, I would be immensely grateful.", "Hooded Man"],
+										["_func", [["setActor", 3]]],
+										["...I hope to see you make the right choice.", "Hooded Man"]
+									],
+									
+									[
+										["_func", [["setActor", 2]]],
+										["...I would've certainly liked if you had made it about three nights sooner, but I suppose I can't complain.", "Hooded Man"],
+										["_func", [["setActor", 0]]],
+										["Regardless, I suppose I ought to properly introduce myself. My name is Michael.", "Michael"],
+										["_func", [["setActor", 2]]],
+										["...And if it's not too much trouble, I have a small request.", "Michael"],
+										["_func", [["setActor", 3]]],
+										["Meet me here again, tomorrow night. I have a bit of work left to do, and I would like you to help me do it.", "Michael"],
+										["_func", [["setActor", 5]]],
+										["You went through the work of gathering all four of those masks, after all...so I figure we ought to put them to good use.", "Michael"],
+										["_func", [["setActor", 1]]],
+										["I'll be sure to supply you with all the necessary tools tomorrow. I hope to see you there.", "Michael"]
+									]
+								]
+							]
+						],
+						["_func", [["removeActor"]]], 
+						["...And off he goes.", ""]
+					],
+					
+					[
+					]
+				]
+			]
+		],
+			
+		["_split", false, "WasGood", true, 
+			[
+				["_split", false, "WasUltimate", true, 
+					[
+						["...That's definitely one way to stop their arguing. It's just...", "Grike"]
+					],
+					[
+						["...Man, and I was just getting to know him...", "Grike"]
+					]
+				]
+			],
+			[
+				["...Maybe it's for the best. She was a little creepy.", "Grike"]
+			]
+		],
+		["_split", true, "Night", 5, 
+			[
+				["...Ah, whatever. I made it through the week...I should get some rest.", "Grike"],
+				["_split", false, "HasTalbert", true, 
+					[
+						["_money"]
+					],
+					[
+						["_split", false, "IsGood", true,
+							[
+								["_func", [["night6", "michael"]]]
+							],
+							[
+								["_split", false, "IsEvil", true,
+									[
+										["_func", [["night6", "vanny"]]]
+									],
+									[
+										["_func", [["credits"]]]
+									]
+								]
+							]
+						]
+					]
+				]
+			],
+			[
+				["...Ah, whatever. I've got a job to do.", "Grike"],
+				["_func", [["salvage"]]]
+			]
+		]
+	]
+}
+"M N4 Vanny"
+{"DIALOGUE":
+	[
+		["Can you guess who it is?", ""],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Third verse, same as the first! I'm so happy, I could burst!", "White Rabbit"],
+		["...Right. Uhh, here's that...clown thing you wanted.", "Grike"],
+		["_func", [["setActor", 0]]],
+		["Ohh, so THAT'S where she was hiding!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Heehee, well, I'm sure she'll be happy to be back with family now!", "White Rabbit"],
+		["...Right.", "Grike"],
+		["So, about what you said last night...", "Grike"],
+		["_func", [["setActor", 2]]],
+		["Eh?", "White Rabbit"],
+		["The animatronics, you...said you wanted to talk about them.", "Grike"],
+		["And, y'know, what made these ones in particular so special.", "Grike"],
+		["_func", [["setActor", 0]]],
+		["Ooh, THAT! Of course, of course! I did promise you, didn't I?", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["And, haha...someone would have to be a real JERK to break a promise, wouldn't they?", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...So, uh...which one did you wanna learn about?", "White Rabbit"],
+		["Well, I guess I wanna know what's up with the rabbit one.", "Grike"],
+		["The thing stinks to high heaven, and the way it looks at me is...different from the others. Creepier.", "Grike"],
+		["...And yet, he seems to be your favorite.", "Grike"],
+		
+		["_func", [["setActor", 1]]],
+		["Well, well, don't you know me well? You couldn't have picked a better one to ask about!", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["The other two have been through a lot, but Spingtrap? Hoo BOY, Springtrap, he's seen it ALL!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["He's half the duo that started this whole company! Always a sideshow...but boy, what a sideshow it was!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["He might not have been the face of the place, but real Fazbear aficionados like me know the truth...he was the REAL backbone of all of this.", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Nobody put things into action like he did! Knew things like he did! Reshaped the world to his very own like he did!", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Ahhh, he's so dreamy...", "White Rabbit"],
+		["...Uh, this is an animatronic we're talking about here, right?", "Grike"],
+		["_func", [["setActor", 2]]],
+		["...Oh, of course, of course! An animatronic, yeah...", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["Though, personally...I like to think of him as a LOT more than that.", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["It's really a shame though, isn't it? He spent so long in the big guy's shadow, he never got a chance to shine...", "White Rabbit"],
+		["The big guy, huh?", "Grike"],
+		["You said he was part of a duo...is that the last one you wanted for your collection?", "Grike"],
+		["_func", [["setActor", 0]]],
+		["Oh, pfft, nah. Nobody knows what happened to that one. Not even me!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["HE'S not the important one here, though...mweeheehee...", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Anyway, have I talked your ear off enough now? Don't forget, you still have one more to find!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["Just one more, and it'll alllll come together...", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["...So I hope you're looking forward to tomorrow as much as I am! Mwwwwwah!", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness yet again.", ""],
+		["A chance to shine...", "Grike"],
+		["...Is THAT why she wants me to collect these guys? To give them another chance in the spotlight?", "Grike"],
+		["I guess that's...more reasonable than what I had in mind.", "Grike"],
+		["...Maybe she isn't so bad after all...?", "Grike"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M N2 Ultimate"
+{"DIALOGUE":
+	[
+		["There's...two people outside?", ""],
+		["...It seems that they're arguing.", ""],
+		["_func",
+			[
+				["addActor", 5, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_MissingChild", 1], 
+				["fadeMusic", "musMidnight_MissingChild", 1, 0]
+			]
+		],
+		
+		["If you knew what was good for you, you'd leave him to me. Neither of you have any idea what you're getting yourselves into here.", "Hooded Man"],
+		["_func", [["switchActor", [6, 1], "sTalksprites_Vanny"]]],
+		["What, so YOU can boss him around? Fat chance! You REEK of ulterior motives!", "White Rabbit"],
+		["_func", [["setActor", 7]]],
+		["...In fact, you reek in general. Jeez, why do you smell like that?", "White Rabbit"],
+		["...Uh, hello?", "Grike"],
+		["_skip"],
+		["_func", [["switchActor", [1, 0]]]],
+		["...Ah, there you are! Yes, I was hoping to-", "Hooded Man"],
+		["_func", [["switchActor", [1, 1]]]],
+		["Well hel-LO there, gorgeous! Yes, you're just who I wanted to see!", "White Rabbit"],
+		["_func", [["switchActor", [5, 0]]]],
+		["Wha- Hey, I was talking!", "Hooded Man"],
+		["_func", [["switchActor", [3, 1]]]],
+		["Ladies first, stinky! It's not like you had anything worthwhile to say, anyhow...", "White Rabbit"],
+		["...Okay, what's this about, exactly?", "Grike"],
+		["_func", [["setActor", 0]]],
+		["Well boy, am I GLAD you asked! See, you've got a little something I want.", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...Well, you got a LOT, actually, but whatever that other stuff you brought home with you was doesn't matter to me right now.", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["You know that green, moldy bunny guy you salvaged? See, funny thing...he actually belongs to ME.", "White Rabbit"],
+		["_func", [["switchActor", [2, 0]]]],
+		["Under what circumstances!? You know neither of you should be handling that...that thing!", "Hooded Man"],
+		
+		["_func", [["setActor", 1]]],
+		["Listen, er...what was your name?", "Hooded Man"],
+		["...Grike.", "Grike"],
+		["_func", [["setActor", 0]]],
+		["...Yes, Grike.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["I apologize if we got off on the wrong foot, but I only want to make one thing clear.", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["Certain things at this company are not to be trifled with. That rabbit is very much one of them.", "Hooded Man"],
+		["_func", [["switchActor", [2, 1]]]],
+		["...Do you mean Springtrap, or do you mean me?", "White Rabbit"],
+		["_func", [["switchActor", [0, 0]]]],
+		["I understand that you're new around here. Consider yourself lucky that you still have time to change course.", "Hooded Man"],
+		["_func", [["setActor", 4]]],
+		["Being around as long as I have, I know I have my share fair of regrets. If I were in your shoes, well...", "Hooded Man"],
+		["_func", [["setActor", 0]]],
+		["...I would've loved to get out while I still had the chance.", "Hooded Man"],
+		["_func", [["switchActor", [4, 1]]]],
+		["Are you...threatening him?", "White Rabbit"],
+		["_func", [["switchActor", [1, 0]]]],
+		["I am only warning you. Both of you.", "Hooded Man"],
+		
+		["_func", [["setActor", 5]]],
+		["If you continue down this path, touching things that should not be touched...", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["...I feel you won't be happy when they come back to bite you.", "Hooded Man"],
+		["_func", [["switchActor", [5, 1]]]],
+		["Tch...you would know a thing about bites, wouldn't you?", "White Rabbit"],
+		["_func", [["switchActor", [0, 0]]]],
+		["...Excuse me?", "Hooded Man"],
+		["_func", [["switchActor", [2, 1]]]],
+		["Oh, c'mon, what's with that look? It was just a joke...", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["Oh well...you get the picture, don't you, Grike?", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["You've got two choices here! You can go along with me...or you can bore yourself to death with whatever THAT guy's got planned.", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["I have a feeling you'll make the right choice in the end.", "White Rabbit"],
+		["_func",
+			[
+				["setObject", "oTalksprite", "sprite_index", [true, "sNOTHING"]],
+				["removeActor"],
+				["fadeMusic", "musMidnight_MissingChild", 0, 1000]
+			]
+		],
+		
+		["...And, just like that, the mysterious white rabbit hopped, skipped and jumped back into the darkness.", ""],
+		["_func",[["addActor", 4, "sTalksprites_Michael"]]],
+		["...Phew. Good riddance.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Listen, er...Grike, was it?", "Hooded Man"],
+		["_func", [["setActor", 2]]],
+		["I like to believe you have good intentions with...whatever it is you're doing here, even if I do not fully understand them.", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["In fact, I appreciate that you brought that mask back with you. If you happen to find any more, I would love to take them off your hands.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Just...steer clear of that rabbit, will you?", "Hooded Man"],
+		["_func", [["setActor", 4]]],
+		["You'll be better off if you don't get your hands dirty.", "Hooded Man"],
+		["_func",[["removeActor"]]],
+		
+		["...And the hooded man takes his leave as well.", ""],
+		["...I barely processed any of that.", "Grike"],
+		["Well, if they show up again, I can only hope they give me more of a straight answer.", "Grike"],
+		["I was really only grabbing these things for cash...", "Grike"],
+		["If those two want them so bad, maybe they're even more valuable than I took them for...?", "Grike"],
+		["...Whatever. I need to get back to work.", "Grike"],
+		["_func", [["salvage"]]]
+	]
+}
+"M N5 Vanny"
+{"DIALOGUE":
+	[
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["...Oh, you beautiful, BEAUTIFUL little thing, you!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["You really got them...ALL of them...", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Oh, I'm so happy, I could KISS you!", "White Rabbit"],
+		["Please don't.", "Grike"],
+		["...Anyway, I held up my end. Now about that reward...", "Grike"],
+		["_func", [["setActor", 4]]],
+		["...Reward?", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["OH, right! Teehee, I nearly forgot!", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Yes, yes...I've got all the pieces I need now...I should be able to get it together for you in no time!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["...If you can give me a day.", "White Rabbit"],
+		["Is it...not just cash?", "Grike"],
+		["(Damn, I knew going through with this was a bad idea...)", "Grike"],
+		["_func", [["setActor", 2]]],
+		["Cash? Fahaha, don't make me laugh! It's something WAY better than that!", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Once you get it, you'll feel like your whole life has been leading up to it! It's...it's priceless!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["I'd even go as far to say it's to DIE for!", "White Rabbit"],
+		["...I'm not gonna show up tomorrow if you word it like that.", "Grike"],
+		["_func", [["setActor", 2]]],
+		["Oh, calm down, it's only a joke...", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["Really though, come back here tomorrow, 12 AM. You will NOT wanna miss what I have for you.", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness...for what may be the final time.", ""],
+		["The restaurant isn't even open tomorrow...", "Grike"],
+		["...But I guess I didn't get this far just to give up at the last minute.", "Grike"],
+		["...Let's see how this goes.", "Grike"],
+		
+		["_split", false, "HasTalbert", true, 
+			[
+				["_money"]
+			],	
+			[
+				["_func", [["night6", "vanny"]]]
+			]
+		]
+	]
+} 
+"M N5 Money"
+{"DIALOGUE":
+	[
+		["_delay", 120],
+		["_func", [["playSound", "sfxPhoneRing", 10, true]]],
+		["...You're kidding me.", "Grike"],
+		["_func",
+			[
+				["stopSound", "sfxPhoneRing"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["_delay", 120],
+		["WAAAAAAAAAAHH!!", "The Boss"],
+		["_effect", 0, 99, "Shake"],
+		["_func", [["playMusic", "musMidnight_TheBoss", 0.5]]],
+		["...Is, uh, is everyting alright? (I'm not getting fired, am I?)", "Grike"],
+		["NO! EVERYTHING IS NOT ALRIGHT!", "The Boss"],
+		["_effect", 0, 2, "Shake"],
+		["_effect", 18, 20, "Shake"],
+		["I've been SCAMMED! SWINDLED! HOODWINKED!", "The Boss"],
+		["_effect", 10, 99, "Shake"],
+		["When were you gonna tell me about these files, huh!?", "The Boss"],
+		["Files? Wait, what files?", "Grike"],
+		["The ones I found in your office, you stooge! I took a look through them, and as it turns out...", "The Boss"],
+		["Those jerks who sold me the company were hiding MILLIONS in property RIGHT UNDER MY NOSE!", "The Boss"],
+		["Look, you're the only chump I can trust with this, so shut your trap and listen up!", "The Boss"],
+		["According to these files, there's a secret bunker out there in the middle of the woods.", "The Boss"],
+		["And, more importantly...the place is stuffed to the brim with animatronics that could make me RRRRRRRICH!!", "The Boss"],
+		["_effect", 94, 128, "Shake"],
+		["_split", false, "IsGoodOrEvil", false,
+			[
+				["I already worked my full week here. Can't you get someone else to do it?", "Grike"],
+				["Grrr...FINE! I'll sweeten the deal.", "The Boss"],
+				["If you do this for me, I'll take you out to a steakhouse I like. My treat!", "The Boss"],
+				["...Alright, you know what, sure.", "Grike"],
+				["Wahaha, excellent! I knew I could count on you.", "The Boss"],
+				["Now MOVE IT!! Time is money!", "The Boss"],
+				["_effect", 4, 13, "Shake"]
+			],
+			[
+				["I need you to crawl down there and retrieve those bots! And it better be NOW!", "The Boss"],
+				["...Oh, and if you do, I'll, uh...take you out to dinner or something. My treat!", "The Boss"],
+				["I BETTER see you there!", "The Boss"]
+			]
+		],
+		["_delay", 120],
+		["_func",
+			[
+				["stopSound", "musMidnight_TheBoss"],
+				["playSound", "sfxPhonePickup", 10, false]
+			]
+		],
+		
+		["_split", false, "IsGoodOrEvil", true,
+			[
+				["...Well, you can't do two things at once. You've got a choice to make here.", ""],
+				["Who will you along with?", ""],
+				["_option", ["Help the Boss", "ChoiceConfirm_Money"]],
+				["_split", false, "IsGood", true,
+					[
+						["_option", ["Help Michael", "ChoiceConfirm_Good"]]
+					],
+					[
+						["_option", ["Help the Rabbit", "ChoiceConfirm_Evil"]]
+					]
+				]
+			],
+			[
+				["...This had better be worth it.", "Grike"],
+				["_func", [["salvage"]]]
+			]
+		]
+	]
+}
+"M N5 Micheal"
+{"DIALOGUE":
+	[
+		["_func",
+			[
+				["addActor", 0, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["...And so you came through.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["...Thank you. I knew you were the one for this job.", "Michael"],
+		["Yeah yeah, don't mention it.", "Grike"],
+		["...So, uh, that's it, yeah? You got everything you needed now?", "Grike"],
+		["_func", [["setActor", 0]]],
+		["...", "Michael"],
+		["...There's more to this, isn't there.", "Grike"],
+		["_func", [["setActor", 4]]],
+		["...Yes. I'm afraid our work here is not quite done.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["First and foremost, you're going to need this.", "Michael"],
+		["Michael shuffles around in his pockets before pulling something out, leaning forward and placing it in your hands.", ""],
+		["It's...a portable game console?", ""],
+		["...I don't think I follow.", "Grike"],
+		
+		["_func", [["setActor", 0]]],
+		["Remember what I told you about the arcade cabinets a few nights ago?", "Michael"],
+		["_func", [["setActor", 2]]],
+		["I have cause to believe the same properties apply even to a device like this.", "Michael"],
+        ["_func", [["setActor", 3]]],
+		["We'll need it to contact that...old friend I told you about.", "Michael"],
+		["...And the masks?", "Grike"],
+		["_func", [["setActor", 0]]],
+		["Those are to draw him out.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["I understand that you do not have a shift tomorrow, but I must ask that you humor me and come in anyway. Same time as your regular shift.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["And it MUST be tomorrow, to be clear. There won't be another chance to do this for a long, long time. Understand?", "Michael"],
+		["I, uh...", "Grike"],
+		["...Yeah. I understand.", "Grike"],
+		["_func", [["setActor", 0]]],
+		["Wonderful. Now, go home and rest...the last thing you'll want to do tomorrow is doze off.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["And do not. Forget. The handheld.", "Michael"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["And so, Michael returns to the darkness. For a moment, he stops, looks you in the eye, and nods, before continuing on his way.", ""],
+		["There's a lot that could go wrong tomorrow, but in spite your natural reservations...", ""],
+		["...You steel yourself, and prepare for what's to come.", ""],
+		
+		["_split", false, "HasTalbert", true, 
+			[
+				["_money"]
+			],
+			[
+				["_func", [["night6", "michael"]]]
+			]
+		]
+	]
+} 
+"M N5 Ultimate"
+{"DIALOGUE":
+	[
+		["_func",
+			[
+				["addActor", 0, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_MissingChild", 1], 
+				["fadeMusic", "musMidnight_MissingChild", 1, 0],
+				["fadeMusic", "musMidnight_TheBoss", 1, 0],
+				["fadeMusic", "sfxWindyAmbience", 0, 0]
+			]
+		],
+		["Well...", "Hooded Man"],
+		["_func", [["setActor", 4]]],
+		["It seems that despite our best efforts to warn you...", "Hooded Man"],
+		["_func", [["switchActor", [4, 1], "sTalksprites_Vanny"]]],
+		["...You still wound up seeing this thing through to the end.", "White Rabbit"],
+		["_func", [["setActor", 7]]],
+		["Seriously, what is your deal!? Are you just doing this for fun!?", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["You didn't make ANYONE happy here! All you did was...TICK US OFF!!", "White Rabbit"],
+		["_func", [["switchActor", [2, 0]]]],
+		["For once, I agree with her. This...really accomplished nothing.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Our goals are fundamentally incompatible. If this was your way of finding a compromise between us, I'm afraid it was all in vain.", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["If you want to do any good with what you've collected here...you'll need to choose between us.", "Hooded Man"],
+		["_func", [["switchActor", [5, 1]]]],
+		["Well, he's not gonna side with YOU, that's for sure.", "White Rabbit"],
+		["_func", [["setActor", 4]]],
+		["...Though I also doubt he'll want to side with me either, considering all that stuff I said last night...", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["But hey, water under the bridge, eh?", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["You've got four LOVELY little animatronics here... Why don't we let bygones be bygones and make the most out of them?", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["I'll be sure to reward you HANDSOMELY if you do~!", "White Rabbit"],
+		["_func", [["switchActor", [4, 0]]]],
+		["If you're smart, you won't fall for such an obvious bribe.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Listen, I understand that we may have gotten off on the wrong foot...but you do still have one last chance to do some good here.", "Hooded Man"],
+		["_func", [["setActor", 0]]],
+		["Hand over those masks, and you'll never have to hear from either of us again.", "Hooded Man"],
+		["_func", [["setActor", 2]]],
+		["Then, you'll be free to...do whatever it is you're trying to do here.", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["Will you make the right choice?", "Hooded Man"],
+		
+		["_split", false, "HasTalbert", true, 
+			[
+				["_skip"],
+				["...Look, if you would just listen to me, I-.", "Grike"],
+				["_delay", 120],
+				["_func",
+					[
+						["stopSound", "musMidnight_MissingChild"],
+						["playSound", "sfxPhoneRing", 10, true]
+					]
+				],
+				["_buffer"],
+				["_func", [["switchActor", [2, 1]]]],
+				["...Uhh, who's that?", "White Rabbit"],
+				["...It's my boss.", "Grike"],
+				["_func",
+					[
+						["stopSound", "sfxPhoneRing"],
+						["playSound", "sfxPhonePickup", 10, false]
+					]
+				],
+				["_delay", 120],
+				
+				["WAAAAAAAAAAHH!!", "The Boss"],
+				["_effect", 0, 99, "Shake"],
+				["_func", [["playMusic", "musMidnight_TheBoss", 0.5]]],
+				["...Is, uh, is everyting alright? (I'm not getting fired, am I?)", "Grike"],
+				["NO! EVERYTHING IS NOT ALRIGHT!", "The Boss"],
+				["_effect", 0, 2, "Shake"],
+				["_effect", 18, 20, "Shake"],
+				["When were you gonna tell me about these FILES, huh!?", "The Boss"],
+				["_func", [["switchActor", [0, 0]]]],
+				["Files? What files?", "Hooded Man"],
+				["Eh? Is there another guy with you?", "The Boss"],
+				["Uh...yeah. I'll put you on speaker.", "Grike"],
+				["_func", [["switchActor", [0, 1]]]],
+				["Uh... Hi there, Mr. Bossman!", "White Rabbit"],
+				["Hey, chump! It's me, the...", "The Boss"],
+				["...Hey, wait a second! I recognize that voice! You're that creep who's been loitering outside my restaurant!", "The Boss"],
+				["_func", [["switchActor", [0, 0]]]],
+				["And you! The other guy! You two are trying to swindle my employees away, aren't you!?", "The Boss"],
+				["_func", [["setActor", 4]]],
+				["Ah, so YOU'RE the one who's decided to keep this walking corpse of a brand alive.", "Hooded Man"],
+				["_func", [["setActor", 1]]],
+				["I have to say, you're certainly living up to everything I expected you to be.", "Hooded Man"],
+				["Bah, some nerve! Don't think I can't see what you're trying to do here.", "The Boss"],
+				["You're trying to get my employees to do your dirty work for you...when the only person they do unpaid work for is ME!", "The Boss"],
+				["_func", [["switchActor", [4, 1]]]],
+				["Now, get lost before you cost me anymore of my time! My employee needs to get back to what REALLY matters here...", "The Boss"],
+				["Making. Me. RRRRRRRRRRICH!!", "The Boss"],
+				["_effect", 12, 99, "Shake"],
+				["_skip"],
+				["If you'd all just quiet down for a second, I-.", "Grike"],
+				
+				["_func",
+					[
+						["switchActor", [1, 0]],
+						["playSound", "sfxMetalImpact", 10, false, 0.5]
+					]
+				],
+				["Oh, what REALLY matters!?", "Hooded Man"],
+				["...He snatched the phone right out of your hands.", ""],
+				["_func", [["setActor", 3]]],
+				["If you cared about what REALLY mattered, you wouldn't have bought this company in the first place!", "Hooded Man"],
+				["_func", [["setActor", 4]]],
+				["Dragging on its miserable legacy, all for a couple pennies...you're absolutely despicable!", "Hooded Man"],
+				["_func", [["switchActor", [5, 1]]]],
+				["Pssh, yeah, not to mention nowhere NEAR as charming as the old owner.", "White Rabbit"],
+				["_func", [["switchActor", [5, 0]]]],
+				["Quiet. You're not part of this.", "Hooded Man"],
+				["_skip"],
+				["For once, just-.", "Grike"],
+				
+				["_prescripted_sequence", "talbert"],
+				
+				["...You furrow your green brow watching the scene unfold in front of you.", ""],
+				["Thinking about your green actions over the past green few days, you wonder why you even went through any of it.", ""],
+				["Why? You took on so much unnecessary extra green work for this job, and for what?", ""],
+				["For people who only care about themselves? So you can just get fired all over again?", ""],
+				["...You grit your teeth. Everybody's playing you for a fool, keeping you just enough in the dark so you'll help them.", ""],
+				["Why should you help someone who won't tell you everything, right?", ""],
+				["...But, maybe... The answers you seek are closer than you realize.", ""],
+				["Your hand drifts into your pocket, awkwardly looking for somewhere to put it, and that's when you feel it.", ""],
+				["_func", [["talbertReveal"]]],
+				["...Those files you bought earlier.", ""],
+				["You don't know who Talbert is, but...", ""],
+				["Without even opening them, you can sense it. The history everyone hid from you...", ""],
+				["...Until now.", ""],
+				["If you're only a few turns of the page away from the context you seek...", ""],
+				["...Then...", ""],
+				["_func", 
+					[
+						["talbertPuppet"],
+						["stopSound", "sfxWindyAmbience"]
+					]
+				],
+				["...Why don't we read them...together?", ""],
+				["_func", [["talbert"]]]
+			],
+					
+			[
+				["Well, it seems no matter what decision you make here...somebody will be left behind. Some loose end will remain untied.", ""],
+				["Perhaps under different circumstances, in another life...there would be some way to make both of them happy.", ""],
+				["...But that life isn't the one you're living, so you'll have to choose.", ""],
+				["Who will you go along with?", ""],
+				["_option", ["Michael", "ChoiceConfirmUlt_Good"]],
+				["_option", ["The rabbit", "ChoiceConfirmUlt_Evil"]]
+			]
+		]
+	]
+} 
+"M N4 Ultimate"
+{"DIALOGUE":
+	[
+		["...It's her.", ""],
+		["_func",
+			[
+				["addActor", 7, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Alright you jerk, give it up! What's your angle here!?", "White Rabbit"],
+		["My...what?", "Grike"],
+		["_func", [["setActor", 6]]],
+		["Don't play dumb with me! I KNOW you're up to something!", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["Do you REALLY expect me to believe the whole newbie schtick? Huh?", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Some guy just shows up someday, and somehow knows exactly what to grab, and exactly how to deal with it?", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["No! You're...you're someone else! I dunno who, but I know you are!", "White Rabbit"],
+		["_func", [["setActor", 4]]],
+		["Because if you weren't...", "White Rabbit"],
+		["_func", [["setActor", 7]]],
+		["Springtrap would've GUTTED YOU LIKE A FISH by now!", "White Rabbit"],
+		["(Just doing my job is considered suspicious? Jeez, I really am a slacker...)", "Grike"],
+		["...Listen, lady, I didn't even know about this place until the job counseler pointed me to it.", "Grike"],
+		["I'm just...some guy. I've got nothing to hide.", "Grike"],
+		["_func", [["setActor", 2]]],
+		["Oh, reeeeaaaally? So you mean to tell me you don't know ANYTHING about the company's history?", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["The bite, the BIG bite, the Freddy Faz-Cola recall, the MCI...NONE of that rings a bell?", "White Rabbit"],
+		["The MC-what?", "Grike"],
+		["_func", [["setActor", 4]]],
+		["...Uh, yeah. The MCI.", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...Surely you've at least heard of THAT, right?", "White Rabbit"],
+		["Uh...no?", "Grike"],
+		["_func", [["setActor", 4]]],
+		["...You mean to tell me you haven't heard of the single most infamous event in this company's entire history?", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Tch, I should've figured... After all, if you DID, I doubt you would still be...", "White Rabbit"],
+		["...", "White Rabbit"],
+		["_func", [["setActor", 4]]],
+		["...You know what?", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Why don't I tell you about it?", "White Rabbit"],
+		
+		["_prescripted_sequence", "mci"],
+		
+		["_func", [["setActor", 0]]],
+		["Haha, that's right! You've been housing a killer in these walls this ENTIRE time!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["_skip"],
+		["Bet you'll think twice about handling those animatronics now... Because guess what? All of them are ALSO...", "White Rabbit"],
+		["_func", [["stopSound", "musMidnight_Vanny"]]],
+		["Haunted? Yeah, uh...I heard.", "Grike"],
+		["_func", [["setActor", 4]]],
+		["...What?", "White Rabbit"],
+		["Yeah, I uh...read an article about those missing kids during my first shift.", "Grike"],
+		["_skip"],
+		["...B-But you said you didn't-", "White Rabbit"],
+		["I knew ABOUT it, I just didn't know it was called, uh...whatever the acronym was.", "Grike"],
+		["_func", [["playSound", "sfxMetalImpact", 10, false], ["setActor", 7]]],
+		["You total JERK! You really couldn't have LEAD WITH THAT!?", "White Rabbit"],
+		["_func", [["setActor", 6]]],
+		["Great, so this whole story was for NOTHING! Why did I even bother showing up!?", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...Okay, fine. No more dressing this up. Let me make this simple.", "White Rabbit"],
+		["_func", [["setActor", 4]]],
+		["Keep your hands off those robots. They're not yours to keep.", "White Rabbit"],
+		["_func", [["removeActor"]]],
+		
+		["...Deflated, the white rabbit returns to the darkness.", ""],
+		["...I didn't know THAT thing was the killer, though...", "Grike"],
+		["Creepy...but whatever she wants him for could be a hell of a lot creepier.", "Grike"],
+		["I hate being in the middle of this...but I guess that's on me for taking the job.", "Grike"],
+		["...", "Grike"],
+		["...Well, it's too late to stop now, and I'm DEFINITELY not giving these things to her.", "Grike"],
+		["There's only...one more of both of these things, right?", "Grike"],
+		["...Wouldn't hurt to complete the set, would it?", "Grike"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M N2 Micheal"
+{"DIALOGUE":
+	[
+		["...It seems someone's outside.", "Grike"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["Pardon me, but...you ARE the night watchman at this location, yes?", "Hooded Man"],
+		["(What's with this guy? He...doesn't look right.)", "Grike"],
+		["...And you are?", "Grike"],
+		["_func", [["setActor", 4]]],
+		["Ah, where are my manners?", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["My name is Michael. Nice to meet you.", "Michael"],
+		["(Heh, another Mike.)", "Grike"],
+		["Uh...likewise.", "Grike"],
+		["_func", [["setActor", 0]]],
+		["Pardon my sudden appearance, it's just that...there was something I wished to ask of you.", "Michael"],
+		["Listen man, if you're looking for money, you're asking the wrong guy. My wage isn't exactly competitive.", "Grike"],
+		["_func", [["setActor", 1]]],
+		["Oh no, no no, nothing like that! It's, well...", "Michael"],
+		["_func", [["setActor", 1]]],
+		["Do you recognize this?", "Michael"],
+		["Out from his dingy sweater, Michael presents something familiar...", ""],
+		["...It's that Freddy mask you pried from the puppet's hands last night!", ""],
+		["Oh hey, yeah! That's...", "Grike"],
+		["...Wait, how the hell did you get that? I could've sworn it was in the...", "Grike"],
+		["_func", [["setActor", 2]]],
+		["I would've thought even you newer hires would at least remember to keep the entrances locked...", "Michael"],
+		["_func", [["setActor", 3]]],
+		["Or did your training go with the rest of the budget cuts?", "Michael"],
+		["...", "Grike"],
+		
+		["_func", [["setActor", 2]]],
+		["...Regardless.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["I just couldn't help but wonder what use you would have for something like this, knowing the hoops you must've jumped through to get it.", "Michael"],
+		["I could wonder just the same about you.", "Grike"],
+		["_func", [["setActor", 0]]],
+		["...Ah, right then, I suppose I never did explain myself, did I?", "Michael"],
+		["_func", [["setActor", 4]]],
+		["You see, as for myself...I suppose you could say I have a...loose end or two to tie up. A bit of a personal score to settle.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["And in order to do so...I need these masks. All four of them.", "Michael"],
+		["So you want me to...", "Grike"],
+		["_func", [["setActor", 0]]],
+		["...Bring the rest to me, yes.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["If you intend to continue visiting the other abandoned Freddy's locations as you have been already, you should quickly find the rest.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["I simply ask that you continue to collect them all and bring them to me.", "Michael"],
+		["...I'll be honest with you, buddy, breaking into my place of work to ask me to do your errands doesn't exactly set a good first impression.", "Grike"],
+		["Why, exactly, should I do this for you and not just call the cops?", "Grike"],
+		["_func", [["setActor", 2]]],
+		["I suppose nothing about this really does benefit you, does it?", "Michael"],
+		["_func", [["setActor", 0]]],
+		["Though, if you do choose to do so regardless...", "Michael"],
+		["_func", [["setActor", 1]]],
+		["...Know that you'd be making an old friend of mine very, very happy.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["I trust you to make the right decision.", "Michael"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And, just as suddenly as he appeared, the mysterious hooded man disappeared into the darkness.", ""],
+		["...What a weirdo.", "Grike"],
+		["What the hell did he even mean by that? By ANY of that?", "Grike"],
+		["...Bah, whatever. I've got a job to do, might as well get back to doing it.", "Grike"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M N2 Vanny"
+{"DIALOGUE":
+	[
+		["Shift two down...", "Grike"],
+		["Finally feels like I'm getting the hang of this.", "Grike"],
+		["_skip"],
+		["Hopefully there won't be anymore surprises from here on-.", "Grike"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Ah, THERE you are~!", "White Rabbit"],
+		["AUGH!", "Grike"],
+		["_effect", 0, 5, "Shake"],
+		["W-What the hell is your problem!?", "Grike"],
+		["_effect", 0, 33, "Shake"],
+		["_func", [["setActor", 2]]],
+		["Awww, is that really any way to greet a fellow fan?", "White Rabbit"],
+		["Fellow...fan?", "Grike"],
+		["_func", [["setActor", 3]]],
+		["C'mon, you aren't fooling me, Mr. Just-So-Happened-To-Salvage-The-One-And-Only-Springtrap-Last-Night!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Nobody takes someone like HIM home with them unless they know exactly who he is.", "White Rabbit"],
+		["...Springtrap? What the hell are you talking about?", "Grike"],
+		["_func", [["setActor", 3]]],
+		["You knooooow...the yellow rabbit? The spring bunny?", "White Rabbit"],
+		["That...raggedy old green thing?", "Grike"],
+		["I just thought I could sell it off for parts, it didn't strike me as...valuable.", "Grike"],
+		["_func", [["setActor", 4]]],
+		["...Wooow. You really DON'T know what you've got on your hands here, huh?", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["...Teehee.", "White Rabbit"],
+		
+		["Who the hell are you, anyway? ...WHAT the hell are you?", "Grike"],
+		["_func", [["setActor", 2]]],
+		["Oh, I dunno...I guess you could call me a collector!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["Yeah...a collector. I'm a big fan of Freddy's memoribilia, and as for the animatronics...", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Heehee...well...I'm a PARTICULARLY big fan of them~!", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["That 'raggedy old green thing' you salvaged is actually quite the collector's item! Real one-of-a-kind stuff right there.", "White Rabbit"],
+		["So you want to...what, buy it off me?", "Grike"],
+		["_func", [["setActor", 2]]],
+		["Yes! ...But not yet.", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["See, as a...collector...just one animatronic isn't enough for me. I need the whole set.", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Ol' Springy's just the first...there's four in total!", "White Rabbit"],
+		["_func", [["setActor", 0]]],
+		["The rest are gonna be just as well-hidden, but you should find 'em all at the other Freddy's locations.", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...If you plan on visiting them like you did last night, at least.", "White Rabbit"],
+		["...", "Grike"],
+		["...How much are you paying?", "Grike"],
+		["_func", [["setActor", 0]]],
+		["Oh, we can discuss your reward AFTER you have all four of them!", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["I just wanna make sure you're as dedicated to this as I am.", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Until then, I'll see ya around, cutie~!", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["...And, just as suddenly as she appeared, the mysterious white rabbit disappeared into the darkness.", ""],
+		["...'Cutie'?", "Grike"],
+		["What a weirdo...although if she's willing to pay...", "Grike"],
+		["...I guess I'll have plenty of time to think about it.", "Grike"],
+		["For now, though...I have a job to do.", "Grike"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M N3 Micheal"
+{"DIALOGUE":
+	[
+		["(...It's that guy again.)", "Grike"],
+		["_func",
+			[
+				["addActor", 0, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["Ah, hello again. I was hoping I'd see you.", "Michael"],
+		["_func", [["setActor", 3]]],
+		["...I see you have yourself another one of the masks.", "Michael"],
+		["Uh...yeah. Here, you wanted this, right?", "Grike"],
+		["_func", [["setActor", 2]]],
+		["Yes, excellent...I had a feeling I could count on you.", "Michael"],
+		["...So, uh...what's the deal with these things, anyway?", "Grike"],
+		["It was a hell of a process to get this thing in the first place...there was this arcade cabinet, then another one of those puppet things, then...", "Grike"],
+		["_func", [["setActor", 0]]],
+		["...Puppet?", "Michael"],
+		["Yeah, like one of the ones we have here. ...Though this one seemed a lot less like it wanted to kill me. It gave me that mask.", "Grike"],
+		["_func", [["setActor", 2]]],
+		["That's...hmm.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["(...Well, there's certainly some purpose behind it...but still, it seems...unlike her. Why would she be so willing to give them up...?)", "Michael"],
+		["...Something wrong?", "Grike"],
+		["_func", [["setActor", 1]]],
+		["...Oh, it's nothing.", "Michael"],
+		["_func", [["setActor", 4]]],
+		["It's just...not often the puppets are so trusting, you know. If they're so willing to work with you...", "Michael"],
+		["_func", [["setActor", 1]]],
+		["Well, I suppose you were the right choice for this job after all.", "Michael"],
+		
+		["_func", [["setActor", 2]]],
+		["Believe it or not, I've actually tried to gather the masks myself on a fair few occasions. Though the Marionette...", "Michael"],
+		["_func", [["setActor", 4]]],
+		["...Well, she doesn't like me very much.", "Michael"],
+		["You're saying the robots can hold grudges?", "Grike"],
+		["_func", [["setActor", 1]]],
+		["The robots are...well, spirited, let's just call them that.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["Hell, I suppose that goes for all the technology around here. Surely you've noticed yourself with those arcade cabinets.", "Michael"],
+		["Yeah. Uhh...one gave me a present.", "Grike"],
+		["...What's up with that, anyway?", "Grike"],
+		["_func", [["setActor", 1]]],
+		["The electronics here are especially susceptible to...well, interference, you could call it.", "Michael"],
+		["_func", [["setActor", 4]]],
+		["Easily influenced by outside forces, to a point that they almost act like a medium.", "Michael"],
+		["_func", [["setActor", 2]]],
+		["So who knows? Maybe that arcade cabinet was trying to tell you something.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["And given that you found this mask...I suppose the message got through.", "Michael"],
+		["...", "Grike"],
+		["_func", [["setActor", 0]]],
+		["...Ah, I apologize. I imagine all of this seems a bit...out there.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["Regardless, you've done well, but we've still work to do. I hope to see you again tomorrow.", "Michael"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And, just as suddenly as he appeared, the mysterious hooded man disappeared into the darkness.", ""],
+		["...He still hasn't told me what the deal with these masks is.", "Grike"],
+		["...Ah well, I guess I'll ask tomorrow.", "Grike"],
+		["For now...I'd better get back to work.", "Grike"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M N3 Ultimate"
+{"DIALOGUE":
+	[
+		["...That man from last night is back.", ""],
+		["_func",
+			[
+				["addActor", 2, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["You know...I can't help but wonder what it is you're trying to accomplish here.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Is your boss giving you a bonus for these? Are you just...curious what might happen?", "Hooded Man"],
+		["_func", [["setActor", 2]]],
+		["I just...struggle to see what your motive is here, especially when I doubt you even know what these things even are.", "Hooded Man"],
+		["_func", [["setActor", 0]]],
+		["...The rabbit, for example. Do you know who - or what, exactly - he is?", "Hooded Man"],
+		["...Listen, whatever they are, I've been handling them fine. You don't have to worry about me.", "Grike"],
+		["_func", [["setActor", 1]]],
+		["I'm more concerned with what consequences freeing him and the others will have.", "Hooded Man"],
+		["_func", [["setActor", 4]]],
+		["...Consequences you clearly don't grasp the weight of.", "Hooded Man"],
+		
+		["_func", [["setActor", 0]]],
+		["...", "Hooded Man"],
+		["_func", [["setActor", 2]]],
+		["...Listen. Let me tell you about this...friend I once knew.", "Hooded Man"],
+		["_func", [["setActor", 0]]],
+		["He was a bit rough around the edges, made plenty of mistakes...but he had a good heart.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Always wanted to do the right thing, you know? And I liked that about him.", "Hooded Man"],
+		["_func", [["setActor", 5]]],
+		["...Yet he was also horribly stubborn. He had this hare-brained plan, and he insisted he do it all himself. \"His cross to bear\", so he said.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["He became obsessed. Fully submerged in his work.", "Hooded Man"],
+		["_func", [["setActor", 2]]],
+		["Maybe because he was in over his head, or maybe just to try and drown out his guilt...", "Hooded Man"],
+		["_func", [["setActor", 0]]],
+		["...But soon, he began meddling with forces far outside his control.", "Hooded Man"],
+		["_func", [["setActor", 1]]],
+		["Do you want to know what happened to him?", "Hooded Man"],
+		["_func", [["setActor", 4]]],
+		["...He turned up dead. His brains splattered across the walls of his study.", "Hooded Man"],
+		["_func", [["setActor", 0]]],
+		["Maybe you won't realize it now, maybe you won't even realize it until after it's too late...", "Hooded Man"],
+		["_func", [["setActor", 3]]],
+		["...But you'll come to realize these things were sealed away for a reason.", "Hooded Man"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And so, the man vanishes back into the darkness yet again. His stare seems to pierce right through you as he walks away...", ""],
+		["...Creepy. I'm never getting a straight answer from anyone around here, am I?", "Grike"],
+		["Who does this guy think he is to tell me what to do? It's not like he's the one who signs my checks.", "Grike"],
+		["And acting like I can't handle myself...I'm not THAT incompetent.", "Grike"],
+		["...Whatever. If I keep at this, it'll be on my own terms.", "Grike"],
+		["If I stick the course long enough...maybe I can finally find out what's going on here.", "Grike"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M N3 Vanny"
+{"DIALOGUE":
+	[
+		["...Great. Her.", "Grike"],
+		["_func",
+			[
+				["addActor", 1, "sTalksprites_Vanny"], 
+				["playMusic", "musMidnight_Vanny", 1], 
+				["fadeMusic", "musMidnight_Vanny", 1, 0]
+			]
+		],
+		
+		["Well, well, well! Look at you, you little lunatic! You actually pulled through!", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["Mweeheehee, I was honestly expecting you to flake on me... I guess you must be some sorta masochist, huh?", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Don't worry, don't worry... I like that about you.", "White Rabbit"],
+		["I mean... The robots aren't THAT hard to deal with. It's not like I've gotten hurt here.", "Grike"],
+		["(Well, unless that papercut I got two nights ago counts...)", "Grike"],
+		["_func", [["setActor", 0]]],
+		["Oh, it's not just that, no. I'm more referring to everything else that's gone on here!", "White Rabbit"],
+		["Everything else? Wait, like what?", "Grike"],
+		["_func", [["setActor", 2]]],
+		["...Oh. Right. I forgot you were new here.", "White Rabbit"],
+		["_func", [["setActor", 5]]],
+		["Y'know, you REALLY should do more research before working with someone...I know I have!", "White Rabbit"],
+		["Well, if you know so much about this place...why don't YOU tell me?", "Grike"],
+		["_func", [["setActor", 1]]],
+		["Oh, I'd LOVE to!", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...It'll have to wait for tomorrow, though.", "White Rabbit"],
+		["_func", [["setActor", 3]]],
+		["After all, we both have work to do, don't we?", "White Rabbit"],
+		["You love keeping me in the dark, huh?", "Grike"],
+		["_func", [["setActor", 0]]],
+		["Oh, I wouldn't call it that...I like to think of it more like a surprise!", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Carrot-and-stick, my friend! What fun is a task if you don't have a prize waiting for you at the end?", "White Rabbit"],
+		["If that's the carrot...what's the stick?", "Grike"],
+		["_func", [["setActor", 4]]],
+		["...Huh?", "White Rabbit"],
+		["_func", [["setActor", 2]]],
+		["...Oh, nothing, nothing! I think I just used the wrong saying there, mweehee...", "White Rabbit"],
+		["_func", [["setActor", 1]]],
+		["Either way, I'll see you tomorrow. Don't let me down~!", "White Rabbit"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Vanny", 0, 1000]
+			]
+		],
+		
+		["And so, the white rabbit disappeared into the darkness yet again.", ""],
+		["...", "Grike"],
+		["...Whatever, man.", "Grike"],
+		["_func", [["salvage"]]]
+	]
+} 
+"M N4 Micheal"
+{"DIALOGUE":
+	[
+		["(...The other Mike's back.)", "Grike"],
+		["_func",
+			[
+				["addActor", 0, "sTalksprites_Michael"], 
+				["playMusic", "musMidnight_Michael", 1], 
+				["fadeMusic", "musMidnight_Michael", 1, 0]
+			]
+		],
+		
+		["Ah, good to see you again. You found the third one.", "Michael"],
+		["_func", [["setActor", 4]]],
+		["...Which should mean only one remains. As much as I would like to say it's smooth sailing from here, you know how things are with this company by now.", "Michael"],
+		["Eh, I got through four shifts of this, what's a fifth?", "Grike"],
+		["...So, uh...what's up with these masks, exactly? You still haven't really told me what's so important about them.", "Grike"],
+		["_func", [["setActor", 1]]],
+		["...Yes, I suppose I owe you that much for getting this far.", "Michael"],
+		["_func", [["setActor", 0]]],
+		["I imagine you're quite familiar with the...reputation this company has garnered by now, yes?", "Michael"],
+		["I've heard rumblings about it, not much more than that.", "Grike"],
+		["_func", [["setActor", 4]]],
+		["A fair few unfortunate events have happened across these locations...I'd be the first to tell you as much.", "Michael"],
+		["_func", [["setActor", 5]]],
+		["Disaster after disaster, tragedy after tragedy...it wouldn't be an exaggeration to say this company has been damned since its inception.", "Michael"],
+		["_func", [["setActor", 0]]],
+		["...And every time a tragedy occurs, those there to witness it become...tainted. As do the objects and places surrounding them.", "Michael"],
+		["_func", [["setActor", 1]]],
+		["In fact, I've no doubt you've experienced this phenomenon already. All those props at the last location you visited...", "Michael"],
+		["_func", [["setActor", 3]]],
+		["...Surely you noticed how heavy the atmosphere around them felt, yes?", "Michael"],
+		["_func", [["setActor", 5]]],
+		["And one particular tragedy...one which I myself was there to witness...", "Michael"],
+		["_func", [["setActor", 4]]],
+		["...Nowhere was it seen closer than through the eyeholes of those masks.", "Michael"],
+		["...I see.", "Grike"],
+		["So...what, did a kid die and possess one of these masks, or something?", "Grike"],
+		
+		["_func", [["setActor", 1]]],
+		["Well, no, not quite. These masks just seem to be imbued with some sort of strong, emotional energy.", "Michael"],
+		
+		["_func", [["setActor", 2]]],
+		["One's potent despair, their fear, their...agony, some might call it.", "Michael"],
+		["Some? What, do you know people who have terminology for this stuff?", "Grike"],
+		["_func", [["setActor", 0]]],
+		["Yes, I've...had people in my life who studied the phenomenon very closely.", "Michael"],
+		["...Uh huh.", "Grike"],
+		["All of this is a little beyond me...but I guess I'm glad you're the one handling these things.", "Grike"],
+		["So, just one more after this, huh?", "Grike"],
+		["_func", [["setActor", 1]]],
+		["Yes, that's right. And this last one is the most important one of all.", "Michael"],
+		["_func", [["setActor", 4]]],
+		["...So don't mess this up.", "Michael"],
+		["_func",
+			[
+				["removeActor"], 
+				["fadeMusic", "musMidnight_Michael", 0, 1000]
+			]
+		],
+		
+		["...And so, Michael vanished once more.", ""],
+		["...Somehow, I feel like I have even more questions than I did two nights ago.", "Grike"],
+		["...Ah, whatever. I'll never have to think about this again after tomorrow.", "Grike"],
+		["One mask left...let's just get this over with.", "Grike"],
+		["_func", [["salvage"]]]
+	]
+}
+
